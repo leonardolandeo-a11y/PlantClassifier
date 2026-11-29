@@ -66,10 +66,13 @@ try {
   execFileSync('docker',['stop','florasort-ai-demo-ollama-bridge-1']);
   try {
     const fallback=await analyze('tomate'); assert.equal(fallback.agronomy.interpretation.status,'UNAVAILABLE');
-    await page.getByText('Interpretación de Ollama no disponible',{exact:true}).waitFor();
+    const recommendations = page.locator('.crop-guidance');
+    await recommendations.getByRole('listitem').first().waitFor();
+    assert.equal(await recommendations.getByRole('listitem').count(), fallback.agronomy.interpretation.recommendations.length);
+    assert.doesNotMatch(await page.locator('.crop-result').innerText(), /ollama|qwen|alcance y limitaciones técnicas|fuentes agronómicas/i);
     await page.getByLabel('Nombre común o científico', { exact: true }).fill('xyzabcqwerty');
     await page.getByRole('button',{name:/Analizar cultivo/}).click();
-    await page.getByRole('alert').filter({hasText:'Ollama no disponible'}).waitFor();
+    await page.getByRole('alert').filter({hasText:'Análisis no disponible'}).waitFor();
   } finally { execFileSync('docker',['start','florasort-ai-demo-ollama-bridge-1']); }
   assert.deepEqual(errors,[]);
   console.log('PASS suggestions, unknown, invalid input, stale result invalidation, 3 widths × 2 themes, real Ollama disconnection');

@@ -1,5 +1,6 @@
 import type { SensorData } from '../../../frontend/src/types/sensor';
 import { ControlRejected } from '../../../frontend/src/movement/controller';
+import { cropProblem, HttpProblem } from '../../../frontend/src/api/problems';
 export type { SensorData };
 type Csrf = { headerName: string; token: string };
 export class ServerResponseError extends Error {}
@@ -22,18 +23,27 @@ export class SensorClient {
     const abort = new AbortController();
     const cancel = () => abort.abort();
     signal?.addEventListener('abort', cancel, {once:true});
-    const timer = setTimeout(cancel, path.startsWith('/sensors') ? 35000 : 1200);
+    const crop = path.startsWith('/api/crops/');
+    const control = path.startsWith('/movement') || path.startsWith('/sensor-servo');
+    const timer = setTimeout(cancel, crop ? 70000 : control || path === '/csrf' ? 1200 : 35000);
     try {
       const headers: Record<string, string> = {};
       if (mutation) {const csrf = await this.initialize(); headers[csrf.headerName] = csrf.token;}
       if (signal?.aborted || abort.signal.aborted) throw new Error('Petición cancelada.');
       if (body !== undefined) headers['Content-Type'] = 'application/json';
-      const response = await fetch(this.origin + path, {method:mutation ? 'POST' : 'GET', credentials:'include', headers,
-        signal:abort.signal, body:body === undefined ? undefined : JSON.stringify(body)});
+      let response: Response;
+      try {
+        response = await fetch(this.origin + path, {method:mutation ? 'POST' : 'GET', credentials:'include', headers,
+          signal:abort.signal, body:body === undefined ? undefined : JSON.stringify(body)});
+      } catch (cause) {
+        if (crop && !signal?.aborted) throw new HttpProblem('No se pudo completar el análisis. Comprueba la conexión y vuelve a intentarlo.', 0, 'crop-network');
+        throw cause;
+      }
       if (!response.ok) {
         if (response.status === 403) {this.csrf = undefined; throw new ServerResponseError('Sesión vencida. Suelta los controles y vuelve a intentarlo.');}
         const problem = await response.json().catch(() => null) as {type?: string} | null;
         const category = problem?.type?.replace('urn:plantclassifier:', '');
+        if (crop) throw cropProblem(response.status, category);
         const messages: Record<string,string> = {
           'stale-sample': 'La muestra ha caducado. Suelta el servo y captura otra vez.',
           'capture-busy': 'Hay otra captura en curso. Vuelve a intentarlo al finalizar.',

@@ -46,7 +46,7 @@ try {
     await page.waitForFunction(()=>document.querySelector('.diagram-values')?.textContent.includes('Izquierda'));
     await page.keyboard.up('a');
     await page.keyboard.up('w');
-    await page.waitForFunction(()=>document.querySelector('#movementStatus')?.textContent.includes('STOP accepted'));
+    await page.locator('#movementStatus[data-command=STOP]').waitFor();
     assert.equal(await page.locator('.is-moving').count(),0);
     // Touch/pointer controls, priority STOP, and release cleanup.
     const forward=page.getByRole('button',{name:'Adelante',exact:true});
@@ -55,10 +55,10 @@ try {
     await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down();
     await page.waitForSelector('.is-moving');
     await page.mouse.up();
-    await page.waitForFunction(()=>document.querySelector('#movementStatus')?.textContent.includes('STOP accepted'));
+    await page.locator('#movementStatus[data-command=STOP]').waitFor();
     await page.keyboard.down('s');await page.waitForSelector('.is-moving.reverse');
     await page.getByRole('button',{name:/STOP/}).click();await page.keyboard.up('s');
-    await page.waitForFunction(()=>document.querySelector('#movementStatus')?.textContent.includes('STOP accepted'));
+    await page.locator('#movementStatus[data-command=STOP]').waitFor();
     await page.locator('.servo-panel').scrollIntoViewIfNeeded();
     await page.keyboard.down('e');
     await page.waitForFunction(()=>document.querySelector('.servo-reading')?.textContent.includes('Girando +'));

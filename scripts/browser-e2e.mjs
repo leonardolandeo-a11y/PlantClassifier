@@ -43,7 +43,13 @@ async function contains(selector, expected) {
     try { await page.waitForFunction(([s,t])=>document.querySelector(s)?.textContent?.includes(t), [selector,expected], {timeout:10000}); }
     catch (error) { throw new Error(`${selector}: expected ${expected}; actual ${await page.locator(selector).textContent()}`, {cause:error}); }
 }
-async function key(key, expected){await page.keyboard.down(key);await contains('#movementStatus',`${expected} accepted`);}
+async function ack(command, steering) {
+    await page.waitForFunction(([command,steering]) => {
+        const status = document.querySelector('#movementStatus')?.dataset;
+        return status?.command === command && (!steering || status.steering === steering);
+    }, [command,steering], {timeout:10000});
+}
+async function key(key, expected){await page.keyboard.down(key);await ack(expected);}
 try {
     let csrfRequests=0;
     page.on('request',request=>{
@@ -79,20 +85,25 @@ try {
     // Bootstrap creates no robot epoch or motion. Later actions reuse its CSRF promise.
     assert.equal(csrfRequests,1);
     await page.getByRole('button',{name:'Movimiento',exact:true}).click();
-    await contains('#movementStatus','Ready for keyboard control');
+    await page.locator('#movementStatus[data-state=IDLE]').waitFor();
+    const movementBounds = () => page.locator('.direction-pad button, #movementStatus').evaluateAll(controls =>
+        controls.map(control => control.getBoundingClientRect().toJSON()));
+    const idleBounds = await movementBounds();
     await key('w','FORWARD'); await page.keyboard.down('a');
-    await contains('#movementStatus','steering LEFT — FORWARD accepted');
-    await page.keyboard.up('a'); await contains('#movementStatus','FORWARD accepted');
-    await page.keyboard.up('w'); await contains('#movementStatus','STOP accepted');
+    await ack('FORWARD','LEFT');
+    assert.deepEqual(await movementBounds(),idleBounds,'Turning must not displace driving controls or the status badge');
+    await page.keyboard.up('a'); await ack('FORWARD','CENTER');
+    await page.keyboard.up('w'); await ack('STOP');
+    assert.deepEqual(await movementBounds(),idleBounds,'STOP must not displace driving controls or the status badge');
     for (const [letter,command] of [['s','BACKWARD'],['d','RIGHT']]) {
-        await key(letter,command); await page.keyboard.up(letter); await contains('#movementStatus','STOP accepted');
+        await key(letter,command); await page.keyboard.up(letter); await ack('STOP');
     }
     for (const [drive, command] of [['w','FORWARD'],['s','BACKWARD']]) {
       for (const [turn, steering] of [['a','LEFT'],['d','RIGHT']]) {
         await key(drive,command); await page.keyboard.down(turn);
-        await contains('#movementStatus',`steering ${steering} — ${command} accepted`);
-        await page.keyboard.up(turn); await contains('#movementStatus',`steering CENTER — ${command} accepted`);
-        await page.keyboard.up(drive); await contains('#movementStatus','STOP accepted');
+        await ack(command,steering);
+        await page.keyboard.up(turn); await ack(command,'CENTER');
+        await page.keyboard.up(drive); await ack('STOP');
       }
     }
     // Real sensor simulator -> Spring -> confirmed servo state, with a brief CENTER keypress.
@@ -107,7 +118,7 @@ try {
     await contains('.servo-reading','Detenido');
     // Exercise STOP while a key is held, then ensure release cannot restart movement.
     await key('w','FORWARD'); await page.locator('#StopMovement').click();
-    await contains('#movementStatus','STOP accepted'); await page.keyboard.up('w');
+    await ack('STOP'); await page.keyboard.up('w');
     console.log('E2E: Repeated keydown');
     // Repeated keydown while physically held must not restart after emergency STOP.
     const stoppedCount=movement.length;
@@ -124,13 +135,13 @@ try {
     assert.ok(renewals.filter(r=>r.status===200).length>=10,'At least ten ACKed renewals in this hold, excluding previous movements');
     assert.ok(renewals.every(r=>!r.failure && (!r.status || r.status===200)),'Heartbeat failure must not be hidden until key release');
     assert.ok(Math.max(0,...gaps)<1500,'Heartbeat scheduling exceeded the independent watchdog');
-    await page.keyboard.up('w'); await contains('#movementStatus','STOP accepted');
+    await page.keyboard.up('w'); await ack('STOP');
     phase='scenario';
     if (process.env.PLANT_TEST_RENDERER_STALL === '1') {
         // Deterministic CPU starvation of the renderer, not a longer device timeout.
         await key('w','FORWARD');
         await page.evaluate(()=>{const end=performance.now()+2200;while(performance.now()<end) {/* deliberate test stall */}});
-        await contains('#movementStatus','STOP unconfirmed');
+        await contains('.movement .control-error','STOP unconfirmed');
         const stopped=await (await fetch(device+'/status',{headers:{'X-Device-Token':process.env.DEVICE_TOKEN}})).json();
         assert.equal(stopped.command,'STOP'); assert.equal(stopped.controlActive,false);
         const count=movement.length;
@@ -141,13 +152,13 @@ try {
     console.log('E2E: Browser blur');
     // Browser blur clears held keys; restoring focus does not restart.
     await key('a','LEFT'); await page.evaluate(()=>window.dispatchEvent(new Event('blur')));
-    await contains('#movementStatus','STOP accepted');
+    await ack('STOP');
     const blurCount=movement.length; await page.waitForTimeout(350); assert.equal(movement.length,blurCount);
     await page.keyboard.up('a');
     await key('w','FORWARD');
     // An editable dashboard field must stop control and ignore WASD typing.
     await page.evaluate(()=>{const input=document.createElement('input');input.id='test-text-field';document.body.append(input);input.focus();});
-    await contains('#movementStatus','STOP accepted');
+    await ack('STOP');
     const count=movement.length; await page.locator('#test-text-field').pressSequentially('wasd');
     assert.equal(movement.length,count); await page.locator('#test-text-field').evaluate(el=>el.remove());
     console.log('E2E: Delay a real');
@@ -160,7 +171,7 @@ try {
     });
     const acquireCount=movement.length;
     await page.keyboard.down('w'); await arrival; await page.keyboard.up('w');
-    releaseAcquisition(); await contains('#movementStatus','STOP accepted');
+    releaseAcquisition(); await ack('STOP');
     assert.deepEqual(movement.slice(acquireCount).map(r=>r.command),['STOP']);
     await page.unroute('**/movement/session');
     console.log('E2E: Hold FORWARD');
@@ -173,16 +184,16 @@ try {
         await route.continue();
     });
     await page.keyboard.down('w'); await moveArrival; await page.keyboard.up('w');
-    await contains('#movementStatus','STOP accepted');
+    await ack('STOP');
     const rejected=page.waitForResponse(r=>new URL(r.url()).pathname==='/movement' && r.status()===409);
     releaseMove();await rejected;await page.waitForTimeout(100);
-    assert.match(await text('#movementStatus'),/STOP accepted/);
+    assert.equal(await page.locator('#movementStatus').getAttribute('data-command'),'STOP');
     await page.unroute('**/movement');
     console.log('E2E: Genuine short');
     // Genuine short presses through the complete stack, followed by fresh actions.
     for(const letter of ['w','a','s','d']){
         await page.keyboard.down(letter);await page.waitForTimeout(50);await page.keyboard.up(letter);
-        await contains('#movementStatus','STOP accepted');
+        await ack('STOP');
     }
     console.log('E2E: All editable');
     // All editable targets ignore robot keys; entering them also cancels movement.
@@ -193,7 +204,7 @@ try {
     }
     await key('w','FORWARD');
     await page.evaluate(()=>{Object.defineProperty(document,'hidden',{configurable:true,value:true});document.dispatchEvent(new Event('visibilitychange'));});
-    await contains('#movementStatus','STOP accepted');
+    await ack('STOP');
     await page.evaluate(()=>{delete document.hidden;document.dispatchEvent(new Event('visibilitychange'));});
     await page.keyboard.up('w');
     await page.getByRole('button',{name:'Datos',exact:true}).click();
@@ -227,19 +238,19 @@ try {
     await page.unroute('**/sensors/capture');
     await page.getByRole('button',{name:'Movimiento',exact:true}).click();
     await page.route('**/movement/session',route=>route.fulfill({status:502,contentType:'application/problem+json',body:'{"status":502}'}));
-    await page.keyboard.down('w'); await contains('#movementStatus','Device unreachable');
+    await page.keyboard.down('w'); await contains('.movement .control-error','Device unreachable');
     const failureCount=movement.length; await page.waitForTimeout(400); assert.equal(movement.length,failureCount);
     await page.keyboard.up('w'); await page.unroute('**/movement/session');
     // A movement transport failure clears held keys and must survive the cleanup STOP ack.
     await page.route('**/movement',route=>route.request().postDataJSON().command==='FORWARD'
         ? route.abort('failed') : route.continue());
-    await page.keyboard.down('w'); await contains('#movementStatus','Connection lost');
-    await contains('#movementStatus','STOP accepted');
+    await page.keyboard.down('w'); await contains('.movement .control-error','Connection lost');
+    await ack('STOP');
     const failedMovementCount=movement.length;
     await page.keyboard.down('w');await page.waitForTimeout(350);
     assert.equal(movement.length,failedMovementCount);
     await page.keyboard.up('w');await page.unroute('**/movement');
-    await key('a','LEFT');await page.keyboard.up('a');await contains('#movementStatus','STOP accepted');
+    await key('a','LEFT');await page.keyboard.up('a');await ack('STOP');
     await page.getByRole('button',{name:'Datos',exact:true}).click();
     assert.equal(await page.locator('#CaptureData').isEnabled(),true);
     assert.deepEqual(errors,[]);
@@ -295,14 +306,14 @@ try {
     await forward.scrollIntoViewIfNeeded();
     const box=await forward.boundingBox();
     await page.mouse.move(box.x+box.width/2,box.y+box.height/2);
-    await page.mouse.down();await contains('#movementStatus','FORWARD accepted');
-    await page.mouse.up();await contains('#movementStatus','STOP accepted');
+    await page.mouse.down();await ack('FORWARD');
+    await page.mouse.up();await ack('STOP');
     if(process.env.PLANT_TEST_BROKER) {
         const broker=process.env.PLANT_TEST_BROKER;
         assert.match(broker,/^plant-browser-mqtt-[0-9a-f]{8}$/);
         await key('w','FORWARD');
         await execute('docker',['stop',broker]);
-        await contains('#movementStatus','Connection lost');
+        await contains('.movement .control-error','Connection lost');
         const deadline=performance.now()+2000;
         let state;
         do {
@@ -322,13 +333,13 @@ try {
         assert.ok(ready,'Broker and device presence must recover');
         await page.waitForTimeout(350); assert.equal(movement.length,before,'Reconnect must not replay motion');
         await page.keyboard.up('w');
-        await key('a','LEFT'); await page.keyboard.up('a'); await contains('#movementStatus','STOP accepted');
+        await key('a','LEFT'); await page.keyboard.up('a'); await ack('STOP');
         console.log('PASS broker outage/restart: watchdog STOP, fresh presence, no automatic resume');
     }
     await key('w','FORWARD');
     const wifi=online=>fetch(device+'/simulation/wifi',{method:'POST',headers:{'X-Device-Token':process.env.DEVICE_TOKEN,'Content-Type':'application/json'},body:JSON.stringify({online})});
     assert.equal((await wifi(false)).status,200);
-    await contains('#movementStatus','Connection lost');
+    await contains('.movement .control-error','Connection lost');
     const disconnected=await (await fetch(device+'/status',{headers:{'X-Device-Token':process.env.DEVICE_TOKEN}})).json();
     assert.equal(disconnected.command,'STOP'); assert.equal(disconnected.controlActive,false);
     await page.waitForTimeout(350);
@@ -337,7 +348,7 @@ try {
     await page.waitForTimeout(1250);
     assert.equal(movement.length,disconnectedCount,'Wi-Fi recovery must not resume held movement');
     await page.keyboard.up('w');
-    await key('a','LEFT'); await page.keyboard.up('a'); await contains('#movementStatus','STOP accepted');
+    await key('a','LEFT'); await page.keyboard.up('a'); await ack('STOP');
     console.log('PASS simulated Wi-Fi loss/recovery: STOP and fresh explicit control');
     console.log('E2E: Actual page abandonment');
     // Actual page abandonment must deliver a keepalive STOP and never reacquire.

@@ -26,8 +26,8 @@ try {
   writeFileSync(process.env.DEMO_REPORT+'/capture.json',JSON.stringify(data,null,2));
   await page.screenshot({path:process.env.DEMO_REPORT+'/dashboard.png',fullPage:true});
   await page.getByRole('button',{name:'Movimiento',exact:true}).click();
-  await page.keyboard.down('w'); await contains('#movementStatus','FORWARD accepted');
-  await page.locator('#StopMovement').click(); await contains('#movementStatus','STOP accepted');
+  await page.keyboard.down('w'); await page.locator('#movementStatus[data-command=FORWARD]').waitFor();
+  await page.locator('#StopMovement').click(); await page.locator('#movementStatus[data-command=STOP]').waitFor();
   await page.keyboard.up('w');
   await page.keyboard.down('e'); await contains('.servo-reading','Girando +');
   await page.keyboard.up('e'); await contains('.servo-reading','Detenido');

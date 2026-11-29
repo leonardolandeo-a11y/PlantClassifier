@@ -1,11 +1,10 @@
+import { modelRange } from '../../utils/sensorPresentation';
 import { Icon, type IconName } from '../layout/Icon';
 export function SensorCard({id, title, value, unit, source, icon, number, range}: {
   id: string; title: string; value: string; unit?: string; source: string; icon: IconName;
   number: number | null | undefined; range: readonly [number, number];
 }) {
-  const valid = typeof number === 'number' && Number.isFinite(number);
-  const outside = valid && (number < range[0] || number > range[1]);
-  const position = valid ? Math.min(100, Math.max(0, (number - range[0]) / (range[1] - range[0]) * 100)) : 0;
+  const { valid, outside, position } = modelRange(number, range);
   return <article className={`sensor-card ${outside ? 'out-of-range' : ''}`}>
     <div className="sensor-heading"><span>{title}</span><Icon name={icon} /></div>
     <div className={`reading ${value.length > 10 ? 'reading-label' : ''}`}><span id={id}>{value}</span>{unit && <small>{unit}</small>}</div>

@@ -29,14 +29,16 @@ try {
     window.act=async (key,type,expected)=>{
       const start=performance.now();
       const before=window.timings.length;
+      const [first, second]=expected.split(' — ');
       const accepted=new Promise((resolve,reject)=>{
         const timer=setTimeout(()=>{observer.disconnect();reject(new Error('No acknowledgement: '+expected+'; '+document.querySelector('#movementStatus')?.textContent));},3000);
         const observer=new MutationObserver(()=>{
-          if(document.querySelector('#movementStatus').textContent.includes(expected+' accepted')){
+          const status=document.querySelector('#movementStatus').dataset;
+          if(status.command===(second ?? first) && (!second || first===('steering '+status.steering))){
             clearTimeout(timer);observer.disconnect();resolve(performance.now());
           }
         });
-        observer.observe(document.querySelector('#movementStatus'),{childList:true,characterData:true,subtree:true});
+        observer.observe(document.querySelector('#movementStatus'),{attributes:true,attributeFilter:['data-command','data-steering']});
       });
       document.dispatchEvent(new KeyboardEvent(type,{key,bubbles:true,cancelable:true}));
       const end=await accepted;

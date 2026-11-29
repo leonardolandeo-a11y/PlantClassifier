@@ -71,6 +71,7 @@ it('acquisition failure cancels old intent and permits a new press', async()=>{
   });
   render(<MovementScreen client={api}/>);
   await act(async()=>{touchDown(screen.getByRole('button',{name:'↑ Adelante'}));});
+  expect(screen.getByRole('alert').textContent).toContain('Network unavailable');
   expect(screen.queryByText('Habilitar para esta sesión de laboratorio')).toBeNull();
   const count=vi.mocked(api.request).mock.calls.length;
   await act(async()=>{(AppState as any).emit('change','active'); touchDown(screen.getByRole('button',{name:'↑ Adelante'}));});
@@ -117,7 +118,7 @@ it('tracks multiple fingers per key, combines axes and preserves advance when st
 it('STOP overtakes held controls and late touch releases cannot restart motors',async()=>{
   const {api,calls}=fakeStation(); render(<MovementScreen client={api}/>);
   await act(async()=>{touchDown(button('↑ Adelante'),1); touchDown(button('↻ Girar +'),2);});
-  await act(async()=>{fireEvent.click(screen.getByText('STOP'));});
+  await act(async()=>{fireEvent.click(screen.getByText('■ STOP'));});
   expect(calls.some(c=>c.body?.command==='STOP')).toBe(true);
   expect(calls.some(c=>c.body?.command==='HOLD')).toBe(true);
   const count=calls.filter(c=>c.mutation).length;
@@ -128,14 +129,14 @@ it('STOP overtakes held controls and late touch releases cannot restart motors',
 it('HOLD cancels servo without dropping held propulsion',async()=>{
   const {api,calls}=fakeStation(); render(<MovementScreen client={api}/>);
   await act(async()=>{touchDown(button('↑ Adelante'),1); touchDown(button('↻ Girar +'),2);});
-  await act(async()=>{fireEvent.click(screen.getByText('HOLD'));});
+  await act(async()=>{fireEvent.click(screen.getByText('HOLD · Detener'));});
   expect(calls.some(c=>c.body?.command==='HOLD')).toBe(true);
   expect(calls.some(c=>c.body?.command==='STOP')).toBe(false);
   await act(async()=>{touchUp(button('↑ Adelante'),1);});
   expect(calls.some(c=>c.body?.command==='STOP')).toBe(true);
 });
 it.each([[667,375],[932,430],[390,844]])('stops and requires fresh touch after resize/orientation to %s × %s',async(width,height)=>{
-  expect(appConfig.expo.orientation).toBe('landscape');
+  expect(appConfig.expo.orientation).toBe('default');
   const {api,calls}=fakeStation(); const view=render(<MovementScreen client={api}/>);
   await act(async()=>{touchDown(button('↑ Adelante'));});
   dimensions.width=width; dimensions.height=height;
@@ -168,7 +169,7 @@ it('does not latch control off after a servo status failure (former enable regre
   const {api}=fakeStation();
   vi.mocked(api.request).mockRejectedValueOnce(new Error('Servo status unavailable'));
   render(<MovementScreen client={api}/>);
-  expect(screen.getByText('Control de laboratorio · Listo')).toBeTruthy();
+  expect(screen.getByText('En espera')).toBeTruthy();
   await act(async()=>{touchDown(button('↑ Adelante'));});
   expect(vi.mocked(api.request).mock.calls.some(([url])=>url==='/movement/session')).toBe(true);
 });
@@ -187,7 +188,7 @@ it.each(['movement','servo'])('STOP during %s acquisition closes late session an
   render(<MovementScreen client={api}/>);
   const label=kind==='movement'?'↑ Adelante':'↻ Girar +';
   await act(async()=>{touchDown(button(label));});
-  await act(async()=>{fireEvent.pointerDown(button('STOP'));});
+  await act(async()=>{fireEvent.pointerDown(button('■ STOP'));});
   await act(async()=>{complete(kind==='movement'?{sessionId:'a'.repeat(32),protocolVersion:2}:{epoch:7,angle:100,state:'holding',deviceTimeMs:0});});
   expect(calls.filter(c=>c.body).map(c=>c.body.command)).toEqual([kind==='movement'?'STOP':'HOLD']);
   await act(async()=>{touchUp(button(label));});
@@ -238,4 +239,20 @@ it('403 invalidates CSRF but never replays a mutation; a fresh action bootstraps
   expect(mutations).toBe(1); expect(bootstraps).toBe(1);
   await api.request('/sensor-servo/session',{mutation:true});
   expect(mutations).toBe(2); expect(bootstraps).toBe(2);
+});
+
+it('changing PWM stops held movement and applies the new speed only on a fresh touch', async () => {
+  const {api, calls} = fakeStation();
+  render(<MovementScreen client={api} />);
+  const forward = () => button('↑ Adelante');
+  await act(async () => {touchDown(forward());});
+  expect(calls.at(-1).body).toMatchObject({command:'FORWARD', speed:150});
+  expect(screen.getByText('Control activo')).toBeTruthy();
+  expect(screen.queryByText(/accepted by ESP32/)).toBeNull();
+  await act(async () => {fireEvent.click(button('PWM 90'));});
+  expect(calls.at(-1).body).toMatchObject({command:'STOP', speed:0});
+  await act(async () => {touchUp(forward());});
+  expect(calls.at(-1).body.command).toBe('STOP');
+  await act(async () => {touchDown(forward());});
+  expect(calls.at(-1).body).toMatchObject({command:'FORWARD', speed:90});
 });

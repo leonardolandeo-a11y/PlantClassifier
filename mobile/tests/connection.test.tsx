@@ -11,7 +11,7 @@ it('requires the injected URL without consulting Metro or fallback servers',asyn
   const fetcher=vi.fn(); vi.stubGlobal('fetch',fetcher);
   render(<App/>);
   await screen.findByText(/Falta EXPO_PUBLIC_API_URL/);
-  fireEvent.click(screen.getByText('Reintentar'));
+  fireEvent.click(screen.getByText('Reintentar conexión'));
   await act(async()=>{});
   expect(fetcher).not.toHaveBeenCalled();
   expect(screen.queryByRole('textbox')).toBeNull();
@@ -27,8 +27,8 @@ it('loads automatically, captures with CSRF and cookies, never acquires physical
   }));
   render(<App/>);
   await screen.findByText('● Conectado · http://station.local:18080');
-  expect(screen.getByText('24.0 °C')).toBeTruthy();
-  fireEvent.click(screen.getByText('＋ Capturar datos'));
+  expect(screen.getAllByText('24.0 °C')[0]).toBeTruthy();
+  fireEvent.click(screen.getByText('Capturar datos'));
   await waitFor(()=>expect(calls).toContain('http://station.local:18080/sensors/capture'));
   expect(calls.some(url=>url.includes('session'))).toBe(false);
 });
@@ -37,16 +37,16 @@ it('shows errors, retries, uses the same injected URL and reconnects without mov
   const latest=vi.spyOn(SensorClient.prototype,'latest').mockRejectedValue(new Error('Sin red'));
   render(<App/>);
   await screen.findByText(/http:\/\/station.local:18080: Sin red/);
-  expect((screen.getByText('＋ Capturar datos').closest('button') as HTMLButtonElement).disabled).toBe(true);
+  expect((screen.getByText('Capturar datos').closest('button') as HTMLButtonElement).disabled).toBe(true);
   latest.mockResolvedValue(null);
-  fireEvent.click(screen.getByText('Reintentar'));
+  fireEvent.click(screen.getByText('Reintentar conexión'));
   await screen.findByText('● Conectado · http://station.local:18080');
   expect(screen.queryByText('Configuración de conexión')).toBeNull();
   fireEvent.click(screen.getByRole('tab',{name:'Movimiento'}));
   await act(async()=>{(AppState as any).emit('change','background');});
   await act(async()=>{(AppState as any).emit('change','active');});
   await screen.findByText('● Conectado · http://station.local:18080');
-  expect(screen.getByText('Control de laboratorio · Listo')).toBeTruthy();
+  expect(screen.getByText('En espera')).toBeTruthy();
 });
 it('aborts obsolete discovery so late data cannot overwrite a new connection',async()=>{
   let finish!: (data:never)=>void;
@@ -90,9 +90,9 @@ it('automatically retries failures, detects lost Wi-Fi and recovers with motors 
   await act(async()=>{await vi.advanceTimersByTimeAsync(5000);});
   expect(screen.getByText('● Conectado · http://station.local:18080')).toBeTruthy();
   fireEvent.click(screen.getByRole('tab',{name:'Movimiento'}));
-  expect(screen.getByText('Control de laboratorio · Listo')).toBeTruthy();
+  expect(screen.getByText('En espera')).toBeTruthy();
   await act(async()=>{await vi.advanceTimersByTimeAsync(5000);});
-  expect(screen.getByText('Control de laboratorio · Listo')).toBeTruthy();
+  expect(screen.getByText('En espera')).toBeTruthy();
   latest.mockRejectedValue(new Error('Wi-Fi perdido'));
   await act(async()=>{await vi.advanceTimersByTimeAsync(5000);});
   expect(screen.getByText('○ Sin conexión')).toBeTruthy();
@@ -100,7 +100,7 @@ it('automatically retries failures, detects lost Wi-Fi and recovers with motors 
   latest.mockResolvedValue(null);
   await act(async()=>{await vi.advanceTimersByTimeAsync(5000);});
   expect(screen.getByText('● Conectado · http://station.local:18080')).toBeTruthy();
-  expect(screen.getByText('Control de laboratorio · Listo')).toBeTruthy();
+  expect(screen.getByText('En espera')).toBeTruthy();
   await act(async()=>{(AppState as any).emit('blur');});
   const calls=latest.mock.calls.length;
   await act(async()=>{await vi.advanceTimersByTimeAsync(15000);});
@@ -146,10 +146,10 @@ it('explicit capture preempts a pending poll, deduplicates taps and ignores its 
   const capture=vi.spyOn(SensorClient.prototype,'capture').mockImplementation(()=>new Promise(resolve=>{finish=resolve;}));
   render(<App/>); await act(async()=>{});
   await act(async()=>{await vi.advanceTimersByTimeAsync(5000);});
-  await act(async()=>{fireEvent.click(screen.getByText('＋ Capturar datos')); fireEvent.click(screen.getByText(/Capturar datos|Leyendo…/));});
+  await act(async()=>{fireEvent.click(screen.getByText('Capturar datos')); fireEvent.click(screen.getByText(/Capturar datos|Capturando…/));});
   expect(capture).toHaveBeenCalledTimes(1);
   await act(async()=>{finish({...reading,temperature:28}); failPoll(new Error('obsolete poll'));});
-  expect(screen.getByText('28.0 °C')).toBeTruthy();
+  expect(screen.getAllByText('28.0 °C')[0]).toBeTruthy();
   expect(screen.getByText('● Conectado · http://station.local:18080')).toBeTruthy();
 });
 
@@ -158,7 +158,7 @@ it.each([[409,'stale-sample','La muestra ha caducado'],[503,'capture-busy','Hay 
   const fetcher=vi.fn(async(url)=>({ok:!String(url).endsWith('/capture'),status:String(url).endsWith('/capture')?status:200,json:async()=>String(url).endsWith('/csrf')?{headerName:'X-CSRF',token:'test'}:String(url).endsWith('/capture')?{type:`urn:plantclassifier:${category}`}:reading}));
   vi.stubGlobal('fetch',fetcher);
   render(<App/>); await screen.findByText('● Conectado · http://station.local:18080');
-  fireEvent.click(screen.getByText('＋ Capturar datos'));
+  fireEvent.click(screen.getByText('Capturar datos'));
   await screen.findByRole('alert');
   expect(screen.getByRole('alert').textContent).toContain(message);
   expect(screen.getByText('● Conectado · http://station.local:18080')).toBeTruthy();
@@ -172,9 +172,9 @@ it('a late successful health read cannot replace the explicitly captured data',a
   vi.spyOn(SensorClient.prototype,'capture').mockResolvedValue({...reading,temperature:29} as never);
   render(<App/>); await act(async()=>{});
   await act(async()=>{await vi.advanceTimersByTimeAsync(5000);});
-  await act(async()=>{fireEvent.click(screen.getByText('＋ Capturar datos'));});
+  await act(async()=>{fireEvent.click(screen.getByText('Capturar datos'));});
   await act(async()=>{finish({...reading,temperature:12});});
-  expect(screen.getByText('29.0 °C')).toBeTruthy();
+  expect(screen.getAllByText('29.0 °C')[0]).toBeTruthy();
 });
 
 it('a capture network failure disconnects without retrying the mutation',async()=>{
@@ -185,7 +185,7 @@ it('a capture network failure disconnects without retrying the mutation',async()
   });
   vi.stubGlobal('fetch',fetcher);
   render(<App/>); await screen.findByText('● Conectado · http://station.local:18080');
-  fireEvent.click(screen.getByText('＋ Capturar datos'));
+  fireEvent.click(screen.getByText('Capturar datos'));
   await screen.findByText('○ Sin conexión');
   expect(screen.getByRole('alert').textContent).toContain('Wi-Fi perdido');
   expect(fetcher.mock.calls.filter(([url])=>String(url).endsWith('/capture'))).toHaveLength(1);

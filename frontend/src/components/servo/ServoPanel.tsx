@@ -34,10 +34,8 @@ export function ServoPanel() {
     };
   }, []);
   return <section className="panel servo-panel" aria-label="Servo de sensores">
-    <div className="eyebrow">ORIENTACIÓN DE SENSORES</div><h2>Orienta los sensores</h2>
-    <div className="servo-diagram"><svg viewBox="0 0 260 155" role="img" aria-label={error || !status ? 'Servo sin confirmar' : `Ángulo comandado confirmado: ${status.angle} grados`}><path d="M87.5 48.4a85 85 0 0 1 85 0" fill="none" stroke="currentColor" strokeWidth="2"/><path d="M87.5 48.4L130 122L172.5 48.4" fill="none" stroke="currentColor" strokeDasharray="3 6"/>{status && !error && <g transform={`rotate(${status.angle - 100} 130 122)`}><path d="M130 122V43" stroke="var(--accent)" strokeWidth="5"/><rect x="112" y="33" width="36" height="20" rx="3" fill="var(--accent)"/></g>}<circle cx="130" cy="122" r="8" fill="currentColor"/><text x="56" y="47">70°</text><text x="118" y="25">100°</text><text x="183" y="47">130°</text></svg><span>Orientación comandada · no medida</span></div>
-    <p className="servo-reading">Ángulo comandado: {status && !error ? `${status.angle}°` : '—'} · Estado: {error ? 'sin confirmar' : (status ? stateLabels[status.state] ?? status.state : 'Conectando…')}</p>
-    <p className="muted">Mantén E / Q o los botones para girar. R centra. Límites: 70–130°.</p>
+    <div className="servo-controls">
+      <div className="control-heading"><h2>Servo de sensores</h2></div>
     <div className="servo-actions">{(['INCREASE', 'DECREASE'] as const).map((command, i) => <button key={command}
       aria-pressed={!error && status?.state === (i === 0 ? 'increasing' : 'decreasing')}
       style={{ touchAction: 'none' }}
@@ -49,6 +47,12 @@ export function ServoPanel() {
       onBlur={() => actions.current.stop()}><span className="servo-arrow" aria-hidden="true">{i === 0 ? '↻' : '↺'}</span><strong>{i === 0 ? 'Girar +' : 'Girar −'}</strong><kbd>{i === 0 ? 'E' : 'Q'}</kbd></button>)}
     <button onClick={() => actions.current.stop()}>Detener giro</button>
     <button onClick={() => actions.current.start('CENTER')}>Centrar</button></div>
-    {error && <p role="alert">{error}</p>}
+      <p className="servo-reading" role="status">Ángulo comandado: {status && !error ? `${status.angle}°` : '—'} · Estado: {error ? 'sin confirmar' : (status ? stateLabels[status.state] ?? status.state : 'Conectando…')}</p>
+    </div>
+    <div className="control-details">
+      {error && <p className="control-error" role="alert">{error}</p>}
+    <div className="servo-diagram"><svg viewBox="0 0 260 155" role="img" aria-label={error || !status ? 'Servo sin confirmar' : `Ángulo comandado confirmado: ${status.angle} grados`}><path d="M87.5 48.4a85 85 0 0 1 85 0" fill="none" stroke="currentColor" strokeWidth="2"/><path d="M87.5 48.4L130 122L172.5 48.4" fill="none" stroke="currentColor" strokeDasharray="3 6"/>{status && !error && <g transform={`rotate(${status.angle - 100} 130 122)`}><path d="M130 122V43" stroke="var(--accent)" strokeWidth="5"/><rect x="112" y="33" width="36" height="20" rx="3" fill="var(--accent)"/></g>}<circle cx="130" cy="122" r="8" fill="currentColor"/><text x="56" y="47">70°</text><text x="118" y="25">100°</text><text x="183" y="47">130°</text></svg><span>Orientación comandada · no medida</span></div>
+    <p className="muted">Mantén E / Q o los botones para girar. R centra. Límites: 70–130°.</p>
+    </div>
   </section>;
 }

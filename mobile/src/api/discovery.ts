@@ -15,6 +15,6 @@ export async function connectStation(configured: string | undefined, signal: Abo
     if (attempt.signal.aborted) throw new Error('Sin respuesta.');
     return {client, origin: new URL(origin).origin, data};
   } catch (error) {
-    throw new Error(`${origin}: ${attempt.signal.aborted ? 'sin respuesta' : error instanceof Error ? error.message : 'no disponible'}`);
+    throw new Error(`${origin}: ${attempt.signal.aborted ? 'sin respuesta' : error instanceof Error ? error.message : 'no disponible'}`, {cause: error});
   } finally { clearTimeout(timer); signal.removeEventListener('abort', cancel); }
 }

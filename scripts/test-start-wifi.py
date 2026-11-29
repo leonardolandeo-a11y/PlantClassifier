@@ -23,11 +23,11 @@ class WifiTests(unittest.TestCase):
         opener.open.return_value.__enter__.side_effect = [backend, metro]
         def result(command, **kwargs):
             return SimpleNamespace(stdout='192.168.2.8:49152' if command[-3:] == ['port','web','8080'] else '')
-        with patch.dict(wifi.os.environ, {'COMPOSE_FILE':'private.yaml', 'EXPO_PUBLIC_API_URL':'http://wrong', 'DEVICE_TRANSPORT':'mqtt'}, clear=True), patch.object(wifi.shutil,'which',return_value='/bin/tool'), patch.object(wifi.Path,'exists',return_value=True), patch.object(wifi,'networks',return_value=[('wlp2s0','192.168.2.8',24)]), patch.object(wifi,'connection_name',side_effect=AssertionError('No NetworkManager in simulation')), patch.object(wifi,'run',side_effect=result) as run, patch.object(wifi,'free_metro_port',return_value=49153), patch.object(wifi.subprocess,'Popen',return_value=process) as popen, patch.object(wifi.urllib.request,'build_opener',return_value=opener), patch.object(wifi,'print_qr') as qr:
+        with patch.dict(wifi.os.environ, {'COMPOSE_FILE':'private.yaml', 'EXPO_PUBLIC_API_URL':'http://wrong', 'EXPO_PUBLIC_DEVICE_TOKEN':'fixture', 'DEVICE_TRANSPORT':'mqtt'}, clear=True), patch.object(wifi.shutil,'which',return_value='/bin/tool'), patch.object(wifi.Path,'exists',return_value=True), patch.object(wifi,'networks',return_value=[('wlp2s0','192.168.2.8',24)]), patch.object(wifi,'connection_name',side_effect=AssertionError('No NetworkManager in simulation')), patch.object(wifi,'run',side_effect=result) as run, patch.object(wifi,'free_metro_port',return_value=49153), patch.object(wifi.subprocess,'Popen',return_value=process) as popen, patch.object(wifi.urllib.request,'build_opener',return_value=opener), patch.object(wifi,'print_qr') as qr:
             self.assertEqual(wifi.simulate(None),0)
         qr.assert_called_once_with('192.168.2.8',49153)
         self.assertEqual(popen.call_args.kwargs['env']['EXPO_PUBLIC_API_URL'],'http://192.168.2.8:49152')
-        self.assertNotIn('COMPOSE_FILE',popen.call_args.kwargs['env'])
+        self.assertNotIn('EXPO_PUBLIC_DEVICE_TOKEN',popen.call_args.kwargs['env'])
         self.assertEqual(popen.call_args.args[0][-1],'49153')
         for call in run.call_args_list:
             command=call.args[0]
@@ -48,7 +48,7 @@ class WifiTests(unittest.TestCase):
     def test_simulation_refuses_concurrent_launcher(self):
         import tempfile
         with tempfile.TemporaryDirectory() as directory, patch.object(wifi.tempfile, 'gettempdir', return_value=directory), patch.object(wifi.sys, 'argv', ['start-wifi.py', '--simulate']), patch.object(wifi, 'simulate') as simulate:
-            with open(wifi.Path(directory) / f'plant-demo-wifi-{wifi.os.getuid()}.lock', 'a') as lock:
+            with open(wifi.Path(directory) / f'{wifi.DEMO_PROJECT}-{wifi.os.getuid()}.lock', 'a') as lock:
                 wifi.fcntl.flock(lock, wifi.fcntl.LOCK_EX | wifi.fcntl.LOCK_NB)
                 with self.assertRaisesRegex(ValueError, 'sesión de demo Wi-Fi activa'):
                     wifi.main()
@@ -59,7 +59,7 @@ class WifiTests(unittest.TestCase):
         with socket.socket() as occupied:
             occupied.bind(('127.0.0.1',0))
             occupied.listen()
-            self.assertNotEqual(wifi.free_metro_port('127.0.0.1'),occupied.getsockname()[1])
+            self.assertNotEqual(wifi.free_metro_port(),occupied.getsockname()[1])
 
     def test_selection_requires_unambiguous_interface(self):
         one = ('wlp2s0', '192.168.2.8', 24)
@@ -100,12 +100,14 @@ class WifiTests(unittest.TestCase):
         from unittest.mock import MagicMock
         config = {'services': {'app': {'ports': [{'host_ip': '192.168.2.8', 'target': 8080, 'published': '18081'}]}}}
         process = MagicMock()
-        process.poll.return_value = 0
+        process.poll.side_effect = [None, 0, 0]
         process.returncode = 0
         opener = MagicMock()
         opener.open.return_value.__enter__.return_value.status = 204
-        with patch.object(wifi.sys, 'argv', ['start-wifi.py'] + arguments), patch.dict(wifi.os.environ, environment, clear=True), patch.object(wifi.shutil, 'which', return_value='/usr/bin/tool'), patch.object(wifi.Path, 'exists', return_value=True), patch.object(wifi, 'networks', return_value=[('wlp2s0', '192.168.2.8', 24)]), patch.object(wifi, 'connection_name', return_value='Lab'), patch.object(wifi.sys.stdin, 'isatty', return_value=False), patch('builtins.input', side_effect=AssertionError('Unexpected prompt')), patch('builtins.print'), patch.object(wifi, 'run', side_effect=lambda command, **kw: SimpleNamespace(stdout=json.dumps(config) if command[-2:]==['--format','json'] else '')) as run, patch.object(wifi.subprocess, 'Popen', return_value=process) as popen, patch.object(wifi.urllib.request, 'build_opener', return_value=opener), patch.object(wifi, 'print_qr') as qr, patch.object(wifi.time, 'sleep', side_effect=KeyboardInterrupt), patch.object(wifi.os, 'killpg') as killpg:
+        opener.open.return_value.__enter__.return_value.read.return_value = b'packager-status:running'
+        with patch.object(wifi.sys, 'argv', ['start-wifi.py'] + arguments), patch.dict(wifi.os.environ, environment, clear=True), patch.object(wifi.shutil, 'which', return_value='/usr/bin/tool'), patch.object(wifi.Path, 'exists', return_value=True), patch.object(wifi, 'networks', return_value=[('wlp2s0', '192.168.2.8', 24)]), patch.object(wifi, 'connection_name', return_value='Lab'), patch.object(wifi.sys.stdin, 'isatty', return_value=False), patch('builtins.input', side_effect=AssertionError('Unexpected prompt')), patch('builtins.print'), patch.object(wifi, 'run', side_effect=lambda command, **kw: SimpleNamespace(stdout=json.dumps(config) if command[-2:]==['--format','json'] else '')) as run, patch.object(wifi.subprocess, 'Popen', return_value=process) as popen, patch.object(wifi.urllib.request, 'build_opener', return_value=opener), patch.object(wifi, 'print_qr') as qr, patch.object(wifi, 'free_metro_port', return_value=49153), patch.object(wifi.time, 'sleep', side_effect=KeyboardInterrupt), patch.object(wifi.os, 'killpg') as killpg:
             if interrupt:
+                process.poll.side_effect = None
                 process.poll.return_value = None
                 with self.assertRaises(KeyboardInterrupt):
                     wifi.main()
@@ -113,7 +115,7 @@ class WifiTests(unittest.TestCase):
                 process.wait.assert_called_once_with(timeout=10)
             else:
                 self.assertEqual(wifi.main(), 0)
-            qr.assert_called_once_with('192.168.2.8')
+            qr.assert_called_once_with('192.168.2.8', 49153)
         for call in run.call_args_list:
             self.assertEqual(call.kwargs['env']['COMPOSE_PROJECT_NAME'], project)
             if call.args[0][1] == 'compose':
@@ -158,6 +160,27 @@ class WifiTests(unittest.TestCase):
             with self.subTest(mode=mode), patch.object(wifi.sys, 'argv', ['start-wifi.py']), patch.dict(wifi.os.environ, {}, clear=True), patch.object(wifi.shutil, 'which', return_value='/usr/bin/tool'), patch.object(wifi.Path, 'exists', return_value=True), patch.object(wifi, 'networks', return_value=[('wlp2s0', '192.168.2.8', 24)]), patch.object(wifi, 'connection_name', return_value='Lab'), patch('builtins.print'), patch.object(wifi, 'run', side_effect=result) as run:
                 with self.assertRaises(ValueError): wifi.main()
                 self.assertFalse(any('up' in call.args[0] or 'stop' in call.args[0] for call in run.call_args_list))
+
+    def test_ollama_bridge_failure_keeps_original_compose(self):
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as directory, patch.object(wifi.subprocess, 'Popen', side_effect=OSError('test-unavailable')):
+            with wifi.with_ollama(['docker', 'compose'], {}, directory, True) as (compose, env):
+                self.assertEqual(compose, ['docker', 'compose'])
+                self.assertEqual(env, {})
+
+    def test_ollama_bridge_container_is_owned_and_cleaned_up(self):
+        from tempfile import TemporaryDirectory
+        from unittest.mock import MagicMock
+        bridge = MagicMock()
+        with TemporaryDirectory() as directory, patch.object(wifi.subprocess, 'Popen', return_value=bridge), patch.object(wifi.Path, 'is_socket', return_value=True), patch.object(wifi, 'run') as start, patch.object(wifi.subprocess, 'run') as docker, patch.object(wifi, 'stop_process') as stop:
+            with wifi.with_ollama(['docker', 'compose'], {}, directory, True) as (compose, env):
+                self.assertIn(str(wifi.ROOT / 'docker-compose.ollama-linux.yaml'), compose)
+                self.assertEqual(env['OLLAMA_SOCKET_DIR'], directory)
+                self.assertEqual(env['OLLAMA_MODEL'], wifi.MODEL)
+                self.assertIn('http-v1', wifi.Path(compose[-1]).read_text())
+                self.assertEqual(start.call_args.args[0][-3:], ['-d', '--no-deps', 'ollama-bridge'])
+            self.assertEqual(docker.call_args.args[0][-4:], ['rm', '-f', '-s', 'ollama-bridge'])
+            stop.assert_called_once_with(bridge)
 
     def test_network_filter_rejects_public_loopback_and_virtual(self):
         import json

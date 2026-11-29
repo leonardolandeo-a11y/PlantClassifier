@@ -33,7 +33,7 @@ for(const width of [1440,390,320]){
 }
 const navigationStart=calls.length;
 await page.keyboard.down('w');
-await page.waitForFunction(()=>document.querySelector('#movementStatus').textContent.includes('FORWARD accepted'));
+await page.locator('#movementStatus[data-command=FORWARD]').waitFor();
 await page.keyboard.down('e');
 await page.waitForFunction(()=>document.querySelector('.servo-reading').textContent.includes('100°'));
 await page.getByRole('button',{name:'Datos',exact:true}).click();

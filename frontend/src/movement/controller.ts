@@ -8,6 +8,7 @@ export function intent(keys: Iterable<string>): Intent {
     const steering = turn === "a" ? "LEFT" : turn === "d" ? "RIGHT" : "CENTER";
     return { command: propulsion === "w" ? "FORWARD" : propulsion === "s" ? "BACKWARD" : turn ? steering : "STOP", steering };
 }
+export const defaultMovementSpeed = 150;
 const powered = (command: Command) => command === "FORWARD" || command === "BACKWARD";
 export interface Acknowledgement {
     steering?: Steering;
@@ -58,6 +59,7 @@ export class MovementControl {
     private inFlight: MovementRequest | null = null;
     private desired: Command = "STOP";
     private steering: Steering | undefined;
+    private speed = defaultMovementSpeed;
     private timer: ReturnType<typeof setTimeout> | undefined;
     constructor(private transport: Transport, private status: (message: string) => void,
                 private failed: () => void) {}
@@ -72,13 +74,14 @@ export class MovementControl {
 
     dispose(): void { this.disposed = true; this.stop(); }
 
-    set(command: Command, steering?: Steering): void {
+    set(command: Command, steering?: Steering, speed = defaultMovementSpeed): void {
         if (this.disposed) return;
         if (command === "STOP") { this.stop(); return; }
         // Zero propulsion overtakes any pending powered request and invalidates its epoch.
         if (!powered(command) && (powered(this.desired) || (this.inFlight && powered(this.inFlight.command)))) this.stop();
         this.desired = command;
         this.steering = steering;
+        this.speed = powered(command) ? speed : 0;
         this.advance();
     }
     private advance(): void {
@@ -161,7 +164,7 @@ export class MovementControl {
             this.fail(new Error("Combined control requires backend and firmware protocol v2")); return;
         }
         const generation = this.generation;
-        const request: MovementRequest = {command: this.desired, steering: this.steering, speed: this.desired === "FORWARD" || this.desired === "BACKWARD" ? 150 : 0, sessionId: this.session, sequence: ++this.sequence};
+        const request: MovementRequest = {command: this.desired, steering: this.steering, speed: this.speed, sessionId: this.session, sequence: ++this.sequence};
         const started = performance.now();
         if (this.lastSentAt !== null) {
             this.diagnostics.heartbeatGapMs = started - this.lastSentAt;
@@ -188,7 +191,7 @@ export class MovementControl {
             if (this.inFlight === request) {
                 this.inFlight = null;
                 if (generation === this.generation && this.session) {
-                    if (this.desired !== request.command || this.steering !== request.steering) this.advance();
+                    if (this.desired !== request.command || this.steering !== request.steering || this.speed !== request.speed) this.advance();
                     // Target start-to-start cadence, with one request in flight and no catch-up queue.
                     else this.timer = setTimeout(() => void this.pump(), Math.max(0, 250 - (performance.now() - started)));
                 }

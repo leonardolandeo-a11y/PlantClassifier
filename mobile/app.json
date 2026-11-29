@@ -1,1 +1,9 @@
-{ "expo": { "name": "PlantClassifier", "slug": "plantclassifier-mobile", "version": "0.1.0", "orientation": "landscape", "userInterfaceStyle": "dark" } }
+{
+  "expo": {
+    "name": "FloraSort",
+    "slug": "plantclassifier-mobile",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic"
+  }
+}

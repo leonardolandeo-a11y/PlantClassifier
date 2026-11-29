@@ -1,12 +1,10 @@
 import type { CropVariable } from '../../types/crops';
-const format = (value: number) => new Intl.NumberFormat('es-PE', { maximumFractionDigits: 2 }).format(value);
-/** Positions are a numeric axis, never a compatibility score. Include outliers rather than clipping them. */
+import { cropRangeAxis, number as format } from '../../utils/cropPresentation';
+
 export function RangeBar({ variable }: { variable: CropVariable }) {
-  const r = variable.documentedRange, value = variable.measuredValue;
-  if (!r || value == null || ![value, r.absoluteMin, r.absoluteMax, r.optimalMin, r.optimalMax].every(Number.isFinite)) return null;
-  const min = Math.min(value, r.absoluteMin), max = Math.max(value, r.absoluteMax);
-  const padding = Math.max((max - min) * .12, .1), low = min - padding, span = max - min + padding * 2;
-  const position = (n: number) => (n - low) / span * 100;
+  const axis = cropRangeAxis(variable);
+  if (!axis) return null;
+  const { r, value, position } = axis;
   return <figure className="crop-range-figure" role="img" aria-label={`Comparación numérica: valor ${format(value)} ${r.unit}; óptimo ${format(r.optimalMin)} a ${format(r.optimalMax)}; límites absolutos ${format(r.absoluteMin)} a ${format(r.absoluteMax)}. No representa aptitud real.`}>
     <div className="crop-range-track" aria-hidden="true">
       <span className="crop-range-absolute" style={{ left: `${position(r.absoluteMin)}%`, width: `${position(r.absoluteMax) - position(r.absoluteMin)}%` }} />

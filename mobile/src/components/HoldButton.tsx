@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Text, Vibration, View, type GestureResponderEvent } from 'react-native';
-import { colors, styles } from '../theme';
+import { useTheme } from '../theme';
 
 // Raw touch IDs allow independent buttons to be held simultaneously. A single
 // responder/Pressable owner cannot reliably represent a multi-finger D-pad.
@@ -8,6 +8,7 @@ export function HoldButton({label, symbol, disabled, press, release, cancel}: {
   label: string; symbol: string; disabled: boolean;
   press: () => void; release: () => void; cancel: () => void;
 }) {
+  const { colors, styles } = useTheme();
   const touches = useRef(new Set<number>());
   const [held, setHeld] = useState(false);
   const pulse = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
@@ -38,7 +39,7 @@ export function HoldButton({label, symbol, disabled, press, release, cancel}: {
     onLayout={event => {bounds.current = event.nativeEvent.layout;}}
     onTouchStart={start} onTouchEnd={end} onTouchCancel={abort}
     onTouchMove={event => {if (event.nativeEvent.changedTouches.some(t => touches.current.has(t.identifier) && (t.locationX < 0 || t.locationY < 0 || t.locationX > bounds.current.width || t.locationY > bounds.current.height))) abort();}}
-    style={[styles.button, {flex:1, minWidth:48, backgroundColor: held ? colors.orange : colors.accent}, disabled && styles.disabled]}>
+    style={[styles.button, {flex:1, minWidth:48, paddingVertical:4, backgroundColor: held ? colors.soft : colors.surface, borderColor: held ? colors.accent : colors.line}, disabled && styles.disabled]}>
     <Text style={[styles.buttonText, {fontSize: 26}]}>{symbol}</Text>
   </View>;
 }

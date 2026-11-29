@@ -3,6 +3,36 @@ import { useMovement } from '../../hooks/useMovement';
 import { useKeyboardMovement } from '../../hooks/useKeyboardMovement';
 import { DirectionButton } from './DirectionButton';
 import { MovementStatus } from './MovementStatus';
-export function MovementPanel() { const movement = useMovement(); useKeyboardMovement(movement.press, movement.release, movement.stop);
- return <section className="panel movement" aria-label="Control del robot"><div className="movement-controls"><div className="eyebrow">CONTROL DEL ROBOT</div><h2>Control del carro</h2><p className="muted">Combina W/S con A/D. Soltar W/S detiene el motor; soltar A/D centra la dirección.</p><RobotSchematic ack={movement.acknowledgement} state={movement.state} /><div className="direction-pad">{[['w','Adelante','↑'],['a','Izquierda','←'],['s','Atrás','↓'],['d','Derecha','→']].map(([letter,label,arrow]) => <DirectionButton key={letter} {...{letter,label,arrow}} active={movement.pressed.includes(letter)} press={movement.press} release={movement.release} />)}<button id="StopMovement" className="stop" onClick={movement.stop}>■ STOP · Detener</button></div><p className="command-summary">Solicitado: motor {movement.command === "FORWARD" || movement.command === "BACKWARD" ? movement.command : "STOP"} · dirección {movement.steering}. Movimiento físico no verificado.</p></div><div className="movement-info"><div className="eyebrow">SESIÓN DE CONTROL</div><h2>Estado del movimiento</h2><MovementStatus state={movement.state} message={movement.message} />{movement.diagnostics && <details><summary>Diagnóstico de comunicación</summary><p>Sesión: {Math.round(movement.diagnostics.acquisitionMs)} ms · Movimiento: {Math.round(movement.diagnostics.movementMs)} ms · STOP: {Math.round(movement.diagnostics.stopMs)} ms · Intervalo entre envíos: {Math.round(movement.diagnostics.heartbeatGapMs)} ms (máximo {Math.round(movement.diagnostics.maxHeartbeatGapMs)} ms) · Fallos: {movement.diagnostics.failures}</p><p>Duraciones HTTP; no representan velocidad física ni confirman STOP por sí solas.</p></details>}<p className="safety-note">ESC para detener · Parada automática al perder el foco</p></div></section>;
+import { movementError } from '../../movement/presentation';
+
+const directions = [['w','Adelante','↑'], ['a','Izquierda','←'], ['s','Atrás','↓'], ['d','Derecha','→']];
+
+export function MovementPanel() {
+  const movement = useMovement();
+  useKeyboardMovement(movement.press, movement.release, movement.stop);
+  const error = movementError(movement.state, movement.message);
+  const timing = movement.diagnostics;
+  return <section className="panel movement" aria-label="Control del robot">
+    <div className="movement-controls">
+      <div className="control-heading">
+        <h2>Control del carro</h2>
+        <MovementStatus state={movement.state} ack={movement.acknowledgement} />
+      </div>
+      <div className="direction-pad">
+        {directions.map(([letter, label, arrow]) => <DirectionButton key={letter} {...{letter, label, arrow}}
+          active={movement.pressed.includes(letter)} press={movement.press} release={movement.release} />)}
+        <button id="StopMovement" className="stop" onClick={movement.stop}>■ STOP · Detener</button>
+      </div>
+    </div>
+    <div className="control-details movement-info">
+      {error && <p className="control-error" role="alert">{error}</p>}
+      <RobotSchematic ack={movement.acknowledgement} state={movement.state} />
+      <p className="safety-note">Combina W/S con A/D. Suelta para detener el motor o centrar la dirección. ESC y pérdida de foco detienen el control.</p>
+      {timing && <details>
+        <summary>Diagnóstico de comunicación</summary>
+        <p>Sesión: {Math.round(timing.acquisitionMs)} ms · Movimiento: {Math.round(timing.movementMs)} ms · STOP: {Math.round(timing.stopMs)} ms · Intervalo entre envíos: {Math.round(timing.heartbeatGapMs)} ms (máximo {Math.round(timing.maxHeartbeatGapMs)} ms) · Fallos: {timing.failures}</p>
+        <p>Duraciones HTTP. La velocidad física y el estado de STOP se verifican por separado.</p>
+      </details>}
+    </div>
+  </section>;
 }

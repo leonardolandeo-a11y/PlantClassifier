@@ -638,7 +638,7 @@ dd {
   border: 1px solid var(--line);
   border-radius: 5px;
   padding: 20px 24px;
-  margin-bottom: 24px;
+  margin-top: 24px;
 }
 .control-intro>div {
   max-width: 650px;
@@ -667,10 +667,14 @@ dd {
   gap: 22px;
   align-items: start;
 }
-.movement-controls>.muted {
-  font-size: 14px;
-  margin-top: 10px;
+.control-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
 }
+.control-heading h2 { font-size: 22px; }
 .direction-pad {
   display: grid;
   grid-template-columns: repeat(3,minmax(0,1fr));
@@ -740,36 +744,31 @@ kbd {
   padding: 1px 4px;
   border-radius: 3px;
 }
-.command-summary {
-  font-size: 12px;
-  color: var(--muted);
-  padding: 14px;
-  background: var(--soft);
-  border: 1px solid var(--line);
-  border-radius: 3px;
-}
-.movement-info {
-  border-top: 1px solid var(--line);
-  padding-top: 24px;
-  margin-top: 24px;
-}
-.movement-info h2 {
-  font-size: 19px;
-}
 .movement-status {
-  margin-top: 16px;
+  flex: 0 0 auto;
+  width: 9rem;
+  height: 2rem;
 }
-.movement-status p {
-  font-size: 14px;
-  color: var(--muted);
-  margin-top: 12px;
-  overflow-wrap: anywhere;
+.movement-status .badge {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
 }
-.state-ERROR p,.state-ERROR .badge {
+.state-ERROR .badge, .control-error {
   color: var(--danger);
+}
+.control-error {
+  font-size: 14px;
+  overflow-wrap: anywhere;
 }
 .state-STOPPING .badge,.state-ACQUIRING .badge {
   color: var(--warning);
+}
+.state-ACTIVE .badge {
+  color: var(--good);
 }
 details {
   font-size: 13px;
@@ -905,15 +904,13 @@ details p {
   font-size: 12px;
 }
 .servo-reading {
-  font-size: 15px;
-  padding: 20px 0;
-  border-bottom: 1px solid var(--line);
-  margin-bottom: 18px;
-  line-height: 1.7;
+  font-size: 14px;
+  margin: 10px 0;
   font-variant-numeric: tabular-nums;
 }
-.servo-panel>.muted {
+.servo-panel .control-details>.muted {
   font-size: 14px;
+  margin-top: 10px;
 }
 .servo-actions {
   display: grid;
@@ -942,12 +939,6 @@ details p {
 .servo-actions button[aria-pressed=true] {
   background: #35383d;
   color: #fff;
-}
-.servo-panel [role=alert] {
-  color: var(--danger);
-  margin-top: 18px;
-  font-size: 14px;
-  overflow-wrap: anywhere;
 }
 footer {
   margin: 0 36px;
@@ -1259,6 +1250,103 @@ footer {
   footer span {
     text-align: right;
     max-width: 180px;
+  }
+}
+@media (orientation:landscape) and (min-width:500px) {
+  .dashboard:has(.control-layout) .main-shell {
+    height: 100dvh;
+    min-height: 0;
+  }
+  .main-shell:has(.control-layout)>.header {
+    min-height: 48px;
+  }
+  main:has(.control-layout) {
+    display: flex;
+    min-height: 0;
+    padding: 8px;
+  }
+  .movement-page-heading {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    margin: 0;
+  }
+  .control-intro, .main-shell:has(.control-layout)>footer {
+    display: none;
+  }
+  .control-layout {
+    flex: 1;
+    min-height: 0;
+    grid-template-columns: minmax(0,1.1fr) minmax(0,1fr);
+    gap: 8px;
+    align-items: stretch;
+  }
+  .control-layout>.panel {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px;
+    min-height: 0;
+  }
+  .control-heading {
+    flex-wrap: nowrap;
+    min-height: 32px;
+  }
+  .control-heading h2 {
+    font-size: clamp(13px, 2.7vw, 22px);
+  }
+  .movement-status {
+    width: clamp(7rem, 18vw, 9rem);
+  }
+  .movement .direction-pad {
+    grid-template-rows: repeat(3,clamp(44px,12dvh,72px));
+    gap: 6px;
+    margin: 6px auto 0;
+  }
+  .movement .direction {
+    gap: 2px;
+  }
+  .movement .direction>span, .servo-panel .servo-arrow {
+    font-size: 20px;
+  }
+  .movement .direction kbd, .servo-actions kbd {
+    display: none;
+  }
+  .servo-panel .servo-actions {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 6px;
+    margin-top: 6px;
+  }
+  .servo-panel .servo-actions button:nth-child(-n+2) {
+    min-height: clamp(48px,12dvh,72px);
+    gap: 2px;
+  }
+  .servo-panel .servo-reading {
+    margin: 6px 0 0;
+  }
+  .control-details {
+    flex: 1;
+    overflow-y: auto;
+    min-height: 0;
+    overscroll-behavior: contain;
+  }
+  .control-details .robot-diagram, .control-details .servo-diagram {
+    margin-top: 0;
+  }
+  .control-details .control-error {
+    margin-bottom: 8px;
+  }
+}
+@media (orientation:landscape) and (500px <= width <= 650px) {
+  main:has(.control-layout) {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+}
+@media (orientation:landscape) and (max-height:420px) {
+  .dashboard:has(.control-layout) :is(.nav-caption, .sidebar-note) {
+    display: none;
   }
 }
 @media (prefers-reduced-motion:reduce) {

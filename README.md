@@ -36,32 +36,50 @@ Compose de hardware. Los comandos fijan el proyecto y omiten los archivos de ent
 para que incluso un `COMPOSE_PROJECT_NAME` local del laboratorio no seleccione sus
 contenedores.
 
-## Expo Go con simuladores
+## Web y Expo Go por Wi-Fi
 
-Dependencias **solo para móvil**: Linux con `ip` (iproute2), Python 3, Node.js 24/npm,
-Docker Compose 2.24.4+, Expo Go compatible con el SDK de `mobile/package.json` y un
-teléfono en la misma Wi-Fi privada. No se necesita NetworkManager en modo simulado.
+Desde la raíz, instala las dependencias con Node.js 24. El lanzador requiere
+Linux con iproute2, Python 3.11+, Docker Compose 2.24.4+ y Expo Go compatible
+con SDK 58. Para ESP32 por HTTP también requiere NetworkManager (`nmcli`).
 
 ```bash
+npm ci
 npm ci --prefix mobile
+
+# Simuladores de sensores y movimiento
 python3 scripts/start-wifi.py --simulate
-# Si hay varias interfaces físicas privadas:
-python3 scripts/start-wifi.py --simulate --interface wlp2s0
+python3 scripts/start-wifi.py --simulate --ollama
+
+# ESP32 por HTTP, con las dos direcciones en .env.lab
+python3 scripts/start-wifi.py
+python3 scripts/start-wifi.py --ollama
 ```
 
-Detecta la IP privada, inicia un proyecto `plantclassifier-demo-wifi-<sesión>` y
-reutiliza el volumen `plantclassifier-demo-wifi_demo_data`. Rechaza otra sesión activa
-para no abrir ese volumen simultáneamente. Obtiene
-el puerto asignado por Docker, verifica `/csrf` e inyecta `EXPO_PUBLIC_API_URL` antes
-de iniciar Metro. Elige un puerto libre para Metro y solo muestra el QR tras comprobar
-su disponibilidad. No pide `CONFIAR`, no lee `.env.lab` y anuncia explícitamente que
-usa HTTP simulado. Ctrl+C cierra Metro, elimina los contenedores y redes de esa
-sesión y conserva los datos. Para reutilizar imágenes locales ya construidas, añade
-`--no-build`. Si otro proceso
-ocupa el puerto entre la selección y el arranque, muestra el error: vuelve a ejecutar;
-no mata procesos ajenos. Si el teléfono no conecta, abre la URL del backend desde él
-y revisa aislamiento Wi-Fi/firewall. La web de escritorio sigue siendo solo loopback.
-**Expo Go no se ha probado en un teléfono físico en esta entrega.**
+Abre la URL **Web y API** en el navegador y escanea el QR con Expo Go desde la
+misma Wi-Fi privada. Ambas interfaces usan el mismo Spring Boot, mediciones
+PostgreSQL, Random Forest y catálogo FAO ECOCROP de 1 953 registros. Expo
+presenta **Datos**, **Movimiento** y **FloraSort AI**, en vertical u horizontal,
+con temas claro y oscuro persistentes.
+
+El lanzador detecta la IP LAN, selecciona un puerto libre para Metro y muestra
+el QR cuando Metro responde. Usa `--interface wlp2s0` (con el nombre de tu
+interfaz) si hay varias IPv4 candidatas. En simulación Docker asigna el puerto
+del backend. Con ESP32 se usa el `APP_PORT` efectivo de `.env.lab` (18080 si
+está vacío) y se puede pedir un puerto libre con
+`APP_PORT=0 python3 scripts/start-wifi.py`. Añade `--no-build` para reutilizar
+las imágenes ya construidas del mismo modo y proyecto.
+
+`--ollama` usa el puente Unix para conectar Spring a Ollama en
+`127.0.0.1:11434`. Si tienes que iniciar Ollama manualmente, usa
+`OLLAMA_HOST=127.0.0.1:11434 ollama serve` con el modelo
+`qwen3.5:9b-q4_K_M` instalado. PostgreSQL y el puente carecen de publicación
+de puertos. Si falla Ollama, siguen operativos el catálogo, la evaluación
+documentada, la captura, Random Forest y el control del robot.
+
+Ctrl+C cierra Metro y la web publicada y conserva las mediciones. La demo usa
+`plantclassifier-demo-wifi_demo_data`. Para ESP32 conserva el nombre de
+proyecto `plantclassifier-wifi` o el que ya usabas. Consulta la guía para
+pruebas y detalles de Expo Go. [Guía móvil](mobile/README.md)
 
 ## Hardware y laboratorio (flujo independiente)
 
@@ -84,7 +102,7 @@ Hay **dos ESP32 independientes**:
 ```mermaid
 flowchart TD
     UI[Navegador: React + TypeScript + Tailwind] -->|Sesión y CSRF| API[Spring Boot / Java 21]
-    MOBILE[Expo: Datos y Movimiento] -->|Cookies y CSRF| API
+    MOBILE[Expo: Datos, Movimiento y FloraSort AI] -->|Cookies y CSRF| API
     API -->|MQTT configurado| BROKER[Mosquitto]
     BROKER --> SENSOR[ESP32 sensores: DHT11, suelo y potenciómetro]
     BROKER --> MOTOR[ESP32 movimiento: simulación por defecto]
@@ -108,33 +126,17 @@ test -f .env || cp .env.example .env
 docker compose up -d --build --wait
 ```
 
-Abre `http://127.0.0.1:18080`: el dashboard permite usar **Datos** para capturar y **Movimiento** para W/A/S/D, sin login. Compose publica en `127.0.0.1` por defecto. Para Expo Go por Wi-Fi, con las dependencias móviles instaladas y tu `.env.lab` existente, ejecuta desde la raíz:
-
-```bash
-python3 scripts/start-wifi.py
-```
-
-Arranca Docker y Expo y muestra el QR sin pedir entrada por teclado. Usa el proyecto
-`plantclassifier-wifi` y `.env.lab` por defecto, con un volumen independiente.
-Solo admite HTTP y rechaza proyectos existentes que no pertenezcan al lanzador.
-No reutiliza el PostgreSQL de laboratorio. Elige puertos libres si el laboratorio
-ya está activo. Para MQTT sigue el [flujo local explícito](docs/END_TO_END_REVIEW.md#flujo-local-por-wi-fi). Si usas otro proyecto o archivo:
+Abre `http://127.0.0.1:18080` para el dashboard local. Para iniciar también
+Expo Go, usa los comandos de Wi-Fi de arriba. El lanzador conserva el flujo
+HTTP de `.env.lab` y valida que el proyecto Compose le pertenezca. Puedes
+seleccionar el proyecto y archivo de un laboratorio ya configurado.
 
 ```bash
 COMPOSE_PROJECT_NAME=mi-proyecto python3 scripts/start-wifi.py --env-file .env.personal
 ```
 
-Detecta la interfaz física y su IPv4 privada e inyecta `EXPO_PUBLIC_API_URL` en Expo,
-sin guardar IPs. Si hay varias interfaces candidatas, especifica `--interface NOMBRE`.
-El teléfono debe estar en la misma red privada. PostgreSQL permanece en loopback;
-el backend se publica solo en la IP seleccionada. Ctrl+C detiene Expo y el backend
-LAN, conservando PostgreSQL y sus datos; un cambio de red también cierra la sesión.
-Expo usa el puerto 8081: si está ocupado, falla sin preguntar por otro puerto.
-Se ejecuta en modo no interactivo (`CI=1`), sin recarga automática al editar código.
-Sin USB/ADB; consulta [la guía móvil](mobile/README.md).
-Si ya tienes datos, conserva el mismo nombre de proyecto Compose y volumen. Para una
-base anterior a Flyway, sigue [MIGRATIONS](docs/MIGRATIONS.md) antes de arrancar.
-Nunca necesitas borrar volúmenes para ejecutar esta guía.
+Para MQTT, usa el flujo local correspondiente. Si la base es anterior a Flyway,
+consulta la guía de migración. [Flujo MQTT local](docs/END_TO_END_REVIEW.md#flujo-local-por-wi-fi) · [Migraciones](docs/MIGRATIONS.md)
 
 ## Simulación del laboratorio (overlay anterior)
 
