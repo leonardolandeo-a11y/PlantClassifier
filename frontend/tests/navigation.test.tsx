@@ -47,7 +47,7 @@ it('leaving movement sends STOP and removes its keyboard control', async () => {
 it('leaving movement holds the servo and removes its shortcuts', async () => {
   const request = vi.mocked(httpClient.request);
   render(<DashboardPage />);
-  expect(screen.getByRole('navigation').querySelectorAll('button')).toHaveLength(2);
+  expect(screen.getByRole('navigation').querySelectorAll('button')).toHaveLength(3);
   fireEvent.click(screen.getByRole('button', {name: 'Movimiento'}));
   await act(async () => fireEvent.keyDown(window, {key: 'e'}));
   await waitFor(() => expect(request).toHaveBeenCalledWith('/sensor-servo', expect.objectContaining({body: expect.objectContaining({command: 'INCREASE'})})));

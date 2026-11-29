@@ -211,7 +211,7 @@ def main():
     # Explicit files prevent an ambient COMPOSE_FILE or automatic override exposing other services.
     with tempfile.TemporaryDirectory(prefix='plant-wifi-') as directory:
         override = Path(directory) / 'wifi.yaml'
-        override.write_text('services:\n  app:\n    restart: "no"\n    labels:\n      com.plantclassifier.wifi-launcher: http-v1\n  db:\n    labels:\n      com.plantclassifier.wifi-launcher: http-v1\nvolumes:\n  plantclassifier_postgres_data:\n    labels:\n      com.plantclassifier.wifi-launcher: http-v1\n')
+        override.write_text('services:\n  app:\n    restart: "no"\n    labels:\n      com.plantclassifier.wifi-launcher: http-v1\n  db:\n    ports: !override []\n    labels:\n      com.plantclassifier.wifi-launcher: http-v1\nvolumes:\n  plantclassifier_postgres_data:\n    labels:\n      com.plantclassifier.wifi-launcher: http-v1\n')
         compose = ['docker', 'compose', '--env-file', str(ROOT / args.env_file), '--project-directory', str(ROOT), '-f', str(ROOT / 'docker-compose.yaml'), '-f', str(override)]
         config = json.loads(run(compose + ['config', '--format', 'json'], env=env, capture_output=True, text=True).stdout)
         port = validate_config(config, ip)

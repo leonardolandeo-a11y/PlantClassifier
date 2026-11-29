@@ -1,5 +1,9 @@
 import { ControlRejected } from '../movement/controller';
 
+export class HttpProblem extends Error {
+  constructor(message: string, public readonly status: number, public readonly category: string) { super(message); }
+}
+
 type Csrf = { headerName: string; token: string };
 export class HttpClient {
   private csrf: Promise<Csrf> | undefined;
@@ -34,7 +38,7 @@ export class HttpClient {
     // A cancelled sensor read must not start after a deferred CSRF bootstrap.
     signal?.throwIfAborted();
     if (body !== undefined) headers['Content-Type'] = 'application/json';
-    const timeout = AbortSignal.timeout((url.startsWith('/movement') || url.startsWith('/sensor-servo')) ? 1200 : 35000);
+    const timeout = AbortSignal.timeout((url.startsWith('/movement') || url.startsWith('/sensor-servo')) ? 1200 : url.startsWith('/api/crops/') ? 70000 : 35000);
     let response: Response;
     try {
       response = await fetch(url, {
@@ -45,12 +49,27 @@ export class HttpClient {
       });
     } catch (error) {
       if (signal?.aborted) throw error;
+      if (url.startsWith('/api/crops/')) throw new HttpProblem('No se pudo completar el análisis. Comprueba la conexión y vuelve a intentarlo.', 0, 'crop-network');
       throw new Error('Network failure or request timeout — device state unconfirmed', { cause: error });
     }
     if (!response.ok) {
       if (response.status === 403) { this.csrf = undefined; throw new Error('Session protection expired; reload the page'); }
       const problem = await response.json().catch(() => null) as { type?: string } | null;
       const category = problem?.type?.replace('urn:plantclassifier:', '');
+      if (url.startsWith('/api/crops/')) {
+        const cropMessages: Record<string, string> = {
+          'crop-disabled': 'Ollama está deshabilitado. Este nombre necesita identificación remota.',
+          'crop-unavailable': 'Ollama no está disponible. Revisa el servicio local y el puente.',
+          'crop-busy': 'Ollama está ocupado con otro análisis. Inténtalo de nuevo en unos segundos.',
+          'crop-timeout': 'Ollama no respondió a tiempo. Puedes volver a intentarlo.',
+          'crop-response': 'Ollama devolvió una respuesta que no se pudo validar. No se presenta como resultado.',
+          'measurement-not-found': 'La medición ya no está disponible. Realiza una nueva captura.',
+          'measurement-invalid': 'La medición contiene valores inválidos y no se puede evaluar.',
+          'crop-input': 'Revisa el nombre del cultivo y la medición.',
+          'invalid-request': 'Introduce un nombre común o científico válido, de 2 a 100 caracteres.',
+        };
+        throw new HttpProblem(cropMessages[category ?? ''] ?? `No se pudo realizar el análisis (${response.status}).`, response.status, category ?? 'crop-error');
+      }
       const messages: Record<string, string> = {
         'sensor-invalid': 'El sensor devolvió una lectura inválida. No se guardó una medición nueva.',
         'sensor-data': 'Lectura fuera de rango o incompleta. No se guardó una medición nueva.',

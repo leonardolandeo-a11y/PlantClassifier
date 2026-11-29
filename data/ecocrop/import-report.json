@@ -1,0 +1,7383 @@
+{
+  "snapshotRows": 2568,
+  "imported": 1953,
+  "skipped": [
+    {
+      "id": "299",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "391",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "432",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "465",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "551",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "553",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "554",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "555",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "556",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "669",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "722",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "897",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "899",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "919",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "921",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "1096",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "1119",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "1257",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "1306",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "1313",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "1448",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "1503",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "1531",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "1621",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "1634",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "1732",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "1733",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "1877",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "1881",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "1947",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "1948",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "1982",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "1988",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2078",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2087",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2119",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2220",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "2474",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "2483",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "2520",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2521",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2550",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2616",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2630",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2637",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "2638",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "2654",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2696",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2700",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2711",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2744",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2762",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2763",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "2777",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2823",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2856",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2914",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2972",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2979",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2984",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "2992",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "3010",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3021",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3066",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3187",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3203",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "3217",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3220",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3263",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3289",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "3309",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3325",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3381",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3390",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3415",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3487",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3558",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3664",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3670",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3682",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3696",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3712",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "3713",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "3721",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3742",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3776",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3803",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3807",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3861",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "3867",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "3877",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "3881",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "3903",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3913",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3916",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "3989",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4057",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4058",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4059",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4089",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4090",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4127",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4164",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4177",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4291",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4300",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4349",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4398",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4400",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4412",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4465",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4479",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4480",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4481",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4485",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4507",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4524",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4531",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4676",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4772",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4815",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4824",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4825",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4837",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4893",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "4935",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4959",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "4967",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5012",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5030",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5050",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5071",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5123",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5124",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5125",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5126",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5147",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5152",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5185",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5199",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5310",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5321",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5349",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5350",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5523",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5591",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5608",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5657",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5719",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5723",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "5860",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5861",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5862",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5863",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5920",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5921",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5933",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5942",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "5943",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "6029",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6080",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "6095",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6109",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "6110",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "6295",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "6304",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6309",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6313",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6404",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6416",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6435",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6615",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6625",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6663",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6707",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "6708",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "6718",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6741",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6742",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6824",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6831",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6860",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6901",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6952",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "6955",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7022",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7033",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7302",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7304",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7330",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7338",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7383",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7394",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7443",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7562",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7563",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7682",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "7704",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7710",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "7721",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7735",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7859",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "7896",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8005",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8047",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8139",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8143",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8144",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8156",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8174",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8267",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8278",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8295",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8355",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8368",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8370",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8398",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8403",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8430",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8452",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8514",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8552",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8566",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8588",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8589",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8596",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8616",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8621",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8622",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8623",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8638",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8646",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8648",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8657",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8659",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8674",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8688",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8709",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8737",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8738",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8739",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8763",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8815",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8819",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8821",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8828",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8853",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8882",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "8952",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8980",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "8995",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9048",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9068",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9149",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9228",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9312",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9359",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9398",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9419",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9421",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "9477",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "9531",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9536",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9537",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9559",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9691",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9716",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "9717",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "9734",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9735",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "9736",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "9737",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "9797",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9804",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9848",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "9941",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10027",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10032",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "10046",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10146",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "10147",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "10278",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10284",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10299",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10314",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10316",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10379",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10380",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10449",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10476",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10478",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10558",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10567",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10624",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10655",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10686",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10687",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10719",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10747",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10753",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10758",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10816",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "10833",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "10834",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "10835",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "10841",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10850",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10853",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10860",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10884",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "10981",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "11059",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11281",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11291",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "11324",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11338",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11360",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "11382",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11401",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "11426",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "11531",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11617",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11668",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11684",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "11691",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "11750",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11814",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11822",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11840",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11849",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11856",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11860",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11870",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11878",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11881",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11929",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11949",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "11951",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "12183",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "12247",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "12381",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "12414",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "12427",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "12429",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "12445",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "12459",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "12500",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "12565",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "12746",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "12957",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "13007",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "13177",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "13402",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "13538",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "13541",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "13678",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "13680",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "13686",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "13695",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "13746",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "13775",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "13913",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "14023",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "14068",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "14189",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "14195",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "14704",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "14766",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "15430",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "15464",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "15477",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "15579",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "15772",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "15774",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "15838",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "16152",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "16375",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "16538",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "16717",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "16822",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "16985",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17061",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17131",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17152",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17177",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17435",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17638",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17643",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "17644",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "17645",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "17646",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "17648",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "17649",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "17650",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "17651",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "17652",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "17654",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "17655",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "17660",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17664",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17836",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17854",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17884",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17895",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "17987",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "18030",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "18051",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "18067",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "18070",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "18072",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "18268",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "18277",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "18286",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "18325",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "18443",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "18471",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "18511",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "30571",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "30919",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "38291",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "43523",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "43938",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "44070",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "44074",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "44160",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "44223",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "45894",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "47120",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "48664",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "48742",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "48854",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "48863",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "48867",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49188",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49189",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49210",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49211",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49212",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49976",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49977",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49978",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49979",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49981",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49982",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49984",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49985",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49986",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49987",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "49988",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "50039",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "50041",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "50042",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "50043",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "50044",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "50045",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "50047",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "50048",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "50471",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "50472",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "74983",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "75000",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "75002",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "75753",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "75754",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "75755",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "75758",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "75759",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "75762",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "75763",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "75764",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "75765",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "76733",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "76830",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "76831",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "76833",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "77244",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "77358",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "77705",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "77946",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "78110",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "78119",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "83541",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "126505",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "148289",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "148293",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "148296",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "199890",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "205644",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "206429",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "209390",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "209788",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "209793",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "209818",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "210763",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "211875",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "213950",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "215991",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "217077",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "217302",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "218049",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "225420",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "227247",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "230580",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "237253",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "238002",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "238003",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "238008",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "238009",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "238663",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "238798",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "238799",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "244366",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "247560",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "366448",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "367567",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "367576",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "367651",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "367652",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "367657",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "367668",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "367678",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "367694",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "367716",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "367718",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "367731",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "368286",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "368320",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "370802",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "372225",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "372235",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "372248",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "372259",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "372260",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "372327",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "372328",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "372329",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "372330",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "376597",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376598",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376599",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376600",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376601",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376602",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376603",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376604",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376605",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376606",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376607",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376608",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376609",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376610",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376611",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376612",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376613",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376614",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376615",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376616",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376617",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376618",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376619",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376620",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376621",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376622",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376623",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376624",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376625",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376626",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376627",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376628",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376629",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376630",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376631",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376632",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376633",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376634",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376635",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376636",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376637",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376638",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376639",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376640",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376641",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376642",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376643",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376644",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376645",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376646",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376647",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376648",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376649",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376650",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376651",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376652",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376653",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376654",
+      "reason": "Unsupported or duplicate scientific name"
+    },
+    {
+      "id": "376655",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376656",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376657",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376658",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376659",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376660",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376661",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376662",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376663",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376664",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376665",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376666",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376667",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376668",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "376669",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "400000",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "400001",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "400002",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "400003",
+      "reason": "No complete reliable interval"
+    },
+    {
+      "id": "400004",
+      "reason": "No complete reliable interval"
+    }
+  ],
+  "discardedIntervals": [
+    {
+      "id": "299",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "299",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "465",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "465",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "501",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "612",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "669",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "669",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "870",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "897",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "897",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "899",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "899",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "919",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "919",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1119",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1119",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1257",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1257",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1306",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1306",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1503",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1503",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1531",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1531",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1621",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1621",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1732",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1732",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1733",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1733",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1961",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1988",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "1988",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2078",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2078",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2087",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2087",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2088",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2119",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2119",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2469",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2520",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2520",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2521",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2521",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2550",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2550",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2616",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2616",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2630",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2630",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2654",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2654",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2696",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2696",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2700",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2700",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2711",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2711",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2737",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2744",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2744",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2761",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2762",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2762",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2777",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2777",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2823",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2823",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2856",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2856",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2914",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2914",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2972",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2972",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2979",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2979",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2984",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "2984",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3010",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3010",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3021",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3021",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3044",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3066",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3066",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3187",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3187",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3217",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3217",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3220",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3220",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3263",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3263",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3304",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3309",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3309",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3325",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3325",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3330",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3381",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3381",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3390",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3390",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3415",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3415",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3487",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3487",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3558",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3558",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3664",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3664",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3670",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3670",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3682",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3682",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3696",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3696",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3721",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3721",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3742",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3742",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3776",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3776",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3803",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3803",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3807",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3807",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3903",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3903",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3913",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3913",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3916",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3916",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3944",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "3993",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4061",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4164",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4164",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4280",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4291",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4291",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4300",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4300",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4349",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4349",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4398",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4398",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4400",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4400",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4412",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4412",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4479",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4479",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4480",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4480",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4485",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4485",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4507",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4507",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4528",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4531",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4531",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4676",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4676",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4815",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4815",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4824",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4824",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4825",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4825",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4837",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4837",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4880",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4935",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4935",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4959",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "4959",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5012",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5012",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5030",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5030",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5050",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5050",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5071",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5071",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5147",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5147",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5152",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5152",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5181",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5199",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5199",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5310",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5310",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5321",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5321",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5554",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5591",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5591",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5608",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5608",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5664",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5707",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5719",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5719",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5723",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "5723",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6029",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6029",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6082",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6095",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6095",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6304",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6304",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6309",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6309",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6313",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6313",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6404",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6404",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6416",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6416",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6435",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6435",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6615",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6615",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6625",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6625",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6663",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6663",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6718",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6718",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6741",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6741",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6742",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6742",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6750",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6820",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6824",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6824",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6831",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6831",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6860",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6860",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6901",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6901",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6952",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6952",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6955",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "6955",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7022",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7022",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7033",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7033",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7089",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7103",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7302",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7302",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7304",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7304",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7330",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7330",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7338",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7338",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7383",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7383",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7394",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7394",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7443",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7443",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7562",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7562",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7563",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7563",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7704",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7704",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7721",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7721",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7735",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7735",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7859",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "7859",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8005",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8005",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8047",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8047",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8139",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8139",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8156",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8156",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8174",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8174",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8295",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8295",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8370",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8370",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8398",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8398",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8403",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8403",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8430",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8430",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8452",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8452",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8514",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8514",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8552",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8552",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8566",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8566",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8588",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8588",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8589",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8589",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8596",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8596",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8674",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8674",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8688",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8688",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8709",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8709",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8737",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8737",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8738",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8738",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8739",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8739",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8763",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8763",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8815",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8815",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8819",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8819",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8821",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8821",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8828",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8828",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8853",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8853",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8894",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8933",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8952",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8952",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8980",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8980",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8995",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "8995",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9048",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9048",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9068",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9068",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9138",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9149",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9149",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9228",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9228",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9312",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9312",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9344",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9359",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9359",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9398",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9398",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9419",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9419",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9468",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9531",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9531",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9536",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9536",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9537",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9537",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9551",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9559",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9559",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9691",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9691",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9734",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9734",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9784",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9797",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9797",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9804",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9804",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9848",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9848",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9941",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "9941",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10027",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10027",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10046",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10046",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10278",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10278",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10284",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10284",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10299",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10299",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10314",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10314",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10316",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10316",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10379",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10379",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10380",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10380",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10449",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10449",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10476",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10476",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10478",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10478",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10539",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10558",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10558",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10567",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10567",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10624",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10624",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10655",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10655",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10686",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10686",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10687",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10687",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10719",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10719",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10747",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10747",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10753",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10753",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10758",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10758",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10841",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10841",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10850",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10850",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10853",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10853",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10860",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10860",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10884",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "10884",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11059",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11059",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11281",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11281",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11324",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11324",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11338",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11338",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11382",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11382",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11531",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11531",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11617",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11617",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11668",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11668",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11750",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11750",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11814",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11814",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11822",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11822",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11840",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11840",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11849",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11849",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11856",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11856",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11860",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11860",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11870",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11870",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11878",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11878",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11881",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11881",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11929",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11929",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11949",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11949",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11951",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "11951",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12183",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12183",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12247",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12247",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12320",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12347",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12381",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12381",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12414",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12414",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12427",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12427",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12429",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12429",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12445",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12445",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12459",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12459",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12500",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12500",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12565",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12565",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12746",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12746",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12957",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "12957",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13007",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13007",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13177",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13177",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13402",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13402",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13538",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13538",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13541",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13541",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13678",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13678",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13680",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13680",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13686",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13686",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13695",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13695",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13746",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13746",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13775",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13775",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13913",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "13913",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "14023",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "14023",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "14068",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "14068",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "14189",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "14189",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "14195",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "14195",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "14704",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "14704",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "14766",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "14766",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15430",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15430",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15464",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15464",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15477",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15477",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15579",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15579",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15772",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15772",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15774",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15774",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15838",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "15838",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "16152",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "16152",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "16375",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "16375",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "16538",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "16538",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "16717",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "16717",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "16822",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "16822",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "16985",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "16985",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17061",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17061",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17131",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17131",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17152",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17152",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17177",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17177",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17435",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17435",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17638",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17638",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17660",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17660",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17664",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17664",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17836",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17836",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17854",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17854",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17884",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17884",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17895",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17895",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17987",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "17987",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18030",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18030",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18051",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18051",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18067",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18067",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18070",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18070",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18072",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18072",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18268",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18268",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18277",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18277",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18286",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18286",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18325",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18325",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18443",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18443",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18471",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18471",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18511",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "18511",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "30571",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "30571",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "30919",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "30919",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "43523",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "43523",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "43938",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "43938",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "44070",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "44070",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "44074",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "44074",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "44160",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "44160",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "44223",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "44223",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "47120",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "47120",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "48664",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "48664",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "48854",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "48854",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "48863",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "48863",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "48867",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "48867",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49188",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49188",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49189",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49189",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49210",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49210",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49211",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49211",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49212",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49212",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49976",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49976",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49977",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49977",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49978",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49978",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49979",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49979",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49980",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49981",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49981",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49982",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49982",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49984",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49984",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49985",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49985",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49986",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49986",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49987",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49987",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49988",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "49988",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50038",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50039",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50039",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50040",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50041",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50041",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50042",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50042",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50043",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50043",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50044",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50044",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50045",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50045",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50047",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50047",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50048",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50048",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50471",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50471",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50472",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "50472",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "74983",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "74983",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75000",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75000",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75002",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75002",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75753",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75753",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75754",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75754",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75755",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75755",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75758",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75758",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75759",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75759",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75762",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75762",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75763",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75763",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75764",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75764",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75765",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "75765",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "76733",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "76733",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "76830",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "76830",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "76831",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "76831",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "76833",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "76833",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "77244",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "77244",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "77301",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "77358",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "77358",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "77705",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "77705",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "77946",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "77946",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "78110",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "78110",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "78119",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "78119",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "126505",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "126505",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "127113",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "148289",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "148289",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "148293",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "148293",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "148296",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "148296",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "206429",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "206429",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "209390",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "209390",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "209788",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "209788",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "209793",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "209793",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "209818",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "209818",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "210763",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "210763",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "211875",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "211875",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "213950",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "213950",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "215991",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "215991",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "217077",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "217077",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "217302",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "217302",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "218049",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "218049",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "225420",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "225420",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "230580",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "230580",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "237253",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "237253",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "238798",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "238798",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "238799",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "238799",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "244366",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "244366",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "247560",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "247560",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "366448",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "366448",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367567",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367567",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367576",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367576",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367651",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367651",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367652",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367652",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367657",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367657",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367668",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367668",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367678",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367678",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367694",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367694",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367716",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367716",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367718",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367718",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367731",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "367731",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "368286",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "368286",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "368320",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "368320",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "370802",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "370802",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376597",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376597",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376598",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376598",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376599",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376599",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376600",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376600",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376601",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376601",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376602",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376602",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376603",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376603",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376604",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376604",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376605",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376605",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376606",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376606",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376607",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376607",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376608",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376608",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376609",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376609",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376610",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376610",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376611",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376611",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376612",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376612",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376613",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376613",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376614",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376614",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376615",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376615",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376616",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376616",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376617",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376617",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376618",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376618",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376619",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376619",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376620",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376620",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376621",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376621",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376622",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376622",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376623",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376623",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376624",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376624",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376625",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376625",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376626",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376626",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376627",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376627",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376628",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376628",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376629",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376629",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376630",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376630",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376631",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376631",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376632",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376632",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376633",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376633",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376634",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376634",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376635",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376635",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376636",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376636",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376637",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376637",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376638",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376638",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376639",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376639",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376640",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376640",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376641",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376641",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376642",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376642",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376643",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376643",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376644",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376644",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376645",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376645",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376646",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376646",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376647",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376647",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376648",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376648",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376649",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376649",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376650",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376650",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376651",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376651",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376652",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376652",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376653",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376653",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376655",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376655",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376656",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376656",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376657",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376657",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376658",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376658",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376659",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376659",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376660",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376660",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376661",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376661",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376662",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376662",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376663",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376663",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376664",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376664",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376665",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376665",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376666",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376666",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376667",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376667",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376668",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376668",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376669",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "376669",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "400000",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "400000",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "400001",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "400001",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "400002",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "400002",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "400003",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "400003",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "400004",
+      "variable": "temperature",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    },
+    {
+      "id": "400004",
+      "variable": "ph",
+      "reason": "Missing, nonfinite, unordered or invalid interval"
+    }
+  ]
+}

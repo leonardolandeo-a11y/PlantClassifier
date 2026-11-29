@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { intent, MovementControl, type Steering, type Command, type ControlState, type Transport } from '../movement/controller';
+import { intent, MovementControl, type Steering, type Command, type ControlState, type Transport, type Acknowledgement } from '../movement/controller';
 import { movementApi } from '../api/movementApi';
 
-type Snapshot = { message: string; state: ControlState; command: Command; steering: Steering; pressed: string[] };
-const initial: Snapshot = { message: 'Ready for keyboard control — press W/A/S/D', state: 'IDLE', command: 'STOP', steering: 'CENTER', pressed: [] };
+type Snapshot = { message: string; state: ControlState; command: Command; steering: Steering; pressed: string[]; acknowledgement: Acknowledgement | null };
+const initial: Snapshot = { message: 'Ready for keyboard control — press W/A/S/D', state: 'IDLE', command: 'STOP', steering: 'CENTER', pressed: [], acknowledgement: null };
 const commands: Record<string, Command> = { w: 'FORWARD', a: 'LEFT', s: 'BACKWARD', d: 'RIGHT' };
 type Runtime = { control: MovementControl; held: Map<string, string>; publish: () => void };
 
@@ -15,7 +15,7 @@ export function useMovement(transport: Transport = movementApi) {
     let message = initial.message;
     const held = new Map<string, string>();
     const command = () => intent(held.values());
-    const publish = () => { if (alive) setSnapshot({ message, state: control.state, ...command(), pressed: [...held.values()] }); };
+    const publish = () => { if (alive) setSnapshot({ message, state: control.state, ...command(), acknowledgement: control.acknowledgement, pressed: [...held.values()] }); };
     const control = new MovementControl(transport, text => {
       message = text;
       // Publish after the controller completes its synchronous state transition.

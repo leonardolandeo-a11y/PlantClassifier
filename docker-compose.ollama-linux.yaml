@@ -1,0 +1,21 @@
+# Linux: start scripts/ollama-bridge.py on the host first (see docs/florasort-ai.md).
+# No host networking, extra host TCP listener, or changes to DB/device/Wi-Fi routing.
+services:
+  ollama-bridge:
+    image: python:3.12-slim
+    user: "${OLLAMA_BRIDGE_UID:-1000}:${OLLAMA_BRIDGE_GID:-1000}"
+    command: [python, /bridge.py, --container, --socket, /ollama/ollama.sock]
+    volumes:
+      - ./scripts/ollama-bridge.py:/bridge.py:ro
+      - ${OLLAMA_SOCKET_DIR:?Set OLLAMA_SOCKET_DIR to the private host socket directory}:/ollama:ro
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+  app:
+    environment:
+      OLLAMA_ENABLED: ${OLLAMA_ENABLED:-true}
+      OLLAMA_URL: http://ollama-bridge:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen3.5:9b-q4_K_M}
+      OLLAMA_TIMEOUT: ${OLLAMA_TIMEOUT:-30s}
+      OLLAMA_MAX_CONCURRENCY: ${OLLAMA_MAX_CONCURRENCY:-1}

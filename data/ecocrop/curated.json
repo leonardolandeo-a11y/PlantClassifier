@@ -1,0 +1,80 @@
+[
+  {
+    "commonName": "Tomate",
+    "scientificName": "Solanum lycopersicum",
+    "aliases": [
+      "tomate",
+      "tomato",
+      "Lycopersicon esculentum"
+    ],
+    "description": "Planta herbácea cultivada por sus frutos.",
+    "references": {
+      "temperature": {
+        "optimalMin": 20,
+        "optimalMax": 27,
+        "absoluteMin": 7,
+        "absoluteMax": 35,
+        "unit": "°C",
+        "scope": "Requisito térmico general de especie; lectura puntual solo orientativa, no serie climática.",
+        "sourceId": "fao-ecocrop-1379"
+      },
+      "ph": {
+        "optimalMin": 5.5,
+        "optimalMax": 6.8,
+        "absoluteMin": 5,
+        "absoluteMax": 7.5,
+        "unit": "pH",
+        "scope": "pH del suelo; requiere una medición de suelo calibrada y representativa.",
+        "sourceId": "fao-ecocrop-1379"
+      }
+    },
+    "sources": [
+      {
+        "id": "fao-ecocrop-1379",
+        "title": "FAO ECOCROP — Lycopersicon esculentum",
+        "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1379",
+        "section": "Data sheet > Ecology: Temperat. requir.; Soil PH; columnas Optimal y Absolute",
+        "accessedOn": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "commonName": "Quinua",
+    "scientificName": "Chenopodium quinoa",
+    "aliases": [
+      "quinua",
+      "quinoa",
+      "quínoa"
+    ],
+    "description": "Planta herbácea anual cultivada como pseudocereal.",
+    "references": {
+      "temperature": {
+        "optimalMin": 14,
+        "optimalMax": 18,
+        "absoluteMin": 2,
+        "absoluteMax": 35,
+        "unit": "°C",
+        "scope": "Requisito térmico general de especie; lectura puntual solo orientativa, no serie climática.",
+        "sourceId": "fao-ecocrop-2509"
+      },
+      "ph": {
+        "optimalMin": 5.5,
+        "optimalMax": 8,
+        "absoluteMin": 4.5,
+        "absoluteMax": 9.5,
+        "unit": "pH",
+        "scope": "pH del suelo; requiere una medición de suelo calibrada y representativa.",
+        "sourceId": "fao-ecocrop-2509"
+      }
+    },
+    "sources": [
+      {
+        "id": "fao-ecocrop-2509",
+        "title": "FAO ECOCROP — Chenopodium quinoa",
+        "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2509",
+        "section": "Data sheet > Ecology: Temperat. requir.; Soil PH; columnas Optimal y Absolute",
+        "accessedOn": "2026-11-28"
+      }
+    ]
+  }
+]

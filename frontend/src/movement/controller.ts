@@ -41,6 +41,7 @@ export class ControlRejected extends Error {}
 export type ControlState = "IDLE" | "ACQUIRING" | "ACTIVE" | "STOPPING" | "ERROR";
 
 export class MovementControl {
+    acknowledgement: Acknowledgement | null = null;
     // Monotonic communication timings, not measured wheel speed. No per-heartbeat logging.
     readonly diagnostics = { acquisitionMs: 0, movementMs: 0, stopMs: 0,
         heartbeatGapMs: 0, maxHeartbeatGapMs: 0, failures: 0 };
@@ -107,6 +108,7 @@ export class MovementControl {
         finally { this.acquiring = false; this.advance(); }
     }
     stop(): void {
+        this.acknowledgement = null;
         clearTimeout(this.timer);
         this.desired = "STOP";
         this.lastSubmitted = "STOP";
@@ -127,6 +129,7 @@ export class MovementControl {
         try {
             const ack = await this.send(request);
 
+            this.acknowledgement = ack;
             this.status(`${this.fault ? this.fault + " · " : ""}Stopped — STOP accepted by ESP32${ack.simulated ? " (simulated)" : " (commanded state)"}`);
         } catch (error) {
             this.fault = message(error);
@@ -174,6 +177,7 @@ export class MovementControl {
         try {
             const ack = await this.send(request);
             if (generation !== this.generation) return;
+            this.acknowledgement = ack;
             const labels: Record<Command, string> = {FORWARD: "Moving forward", BACKWARD: "Moving backward", LEFT: "Turning left", RIGHT: "Turning right", CENTER: "Steering centered", STOP: "Stopped"};
             this.status(`${labels[ack.command]}${ack.steering ? " · steering " + ack.steering : ""} — ${ack.command} accepted by ESP32${ack.simulated ? " (simulated)" : " (commanded; no motion feedback)"}`);
         } catch (error) {
